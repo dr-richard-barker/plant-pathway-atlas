@@ -8,11 +8,11 @@
     </glyph>
     <glyph id="comp_vacuolar_membrane" class="compartment">
       <label text="Vacuolar Membrane" />
-      <bbox x="135.29" y="317.30" w="771.69" h="237.30" />
+      <bbox x="135.30" y="317.30" w="771.67" h="237.30" />
     </glyph>
     <glyph id="PM_H_ATPASE_AHA" class="complex" compartmentRef="comp_plasma_membrane">
       <label text="PM H+-ATPase (AHA)" />
-      <bbox x="147.39" y="102.00" w="206.23" h="67.65" />
+      <bbox x="147.38" y="102.00" w="206.23" h="67.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="PM_H_ATPASE_AHA" compartment="plasma_membrane" mapmanBin="34.3.1">
           <ns0:locus>AT2G18960</ns0:locus>
@@ -22,7 +22,7 @@
     </glyph>
     <glyph id="INWARD_K_CHANNELS" class="complex" compartmentRef="comp_plasma_membrane">
       <label text="Inward-Rectifying K+ (KAT/AKT)" />
-      <bbox x="385.62" y="102.00" w="241.85" h="67.65" />
+      <bbox x="385.61" y="102.00" w="241.85" h="67.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="INWARD_K_CHANNELS" compartment="plasma_membrane" mapmanBin="34.2.1">
           <ns0:locus>AT5G46240</ns0:locus>
@@ -32,7 +32,7 @@
     </glyph>
     <glyph id="OUTWARD_K_CHANNELS" class="macromolecule" compartmentRef="comp_plasma_membrane">
       <label text="Outward-Rectifying K+ (GORK)" />
-      <bbox x="659.47" y="113.00" w="235.42" h="45.65" />
+      <bbox x="659.46" y="113.00" w="235.42" h="45.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="OUTWARD_K_CHANNELS" compartment="plasma_membrane" mapmanBin="34.2.2">
           <ns0:locus>AT5G37500</ns0:locus>
@@ -41,7 +41,7 @@
     </glyph>
     <glyph id="PLASMA_MEMBRANE_PIPS" class="macromolecule" compartmentRef="comp_plasma_membrane">
       <label text="Plasma Membrane Aquaporins" />
-      <bbox x="40.00" y="209.65" w="232.38" h="63.65" />
+      <bbox x="40.00" y="209.65" w="232.37" h="63.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="PLASMA_MEMBRANE_PIPS" compartment="plasma_membrane" mapmanBin="34.1.1">
           <ns0:locus>AT3G61430</ns0:locus>
@@ -51,7 +51,7 @@
     </glyph>
     <glyph id="AQUAPORIN_GATING" class="macromolecule" compartmentRef="comp_plasma_membrane">
       <label text="Phosphorylation Gating" />
-      <bbox x="304.38" y="218.65" w="205.57" h="45.65" />
+      <bbox x="304.37" y="218.65" w="205.57" h="45.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="AQUAPORIN_GATING" compartment="plasma_membrane" mapmanBin="34.1.3">
           <ns0:locus>AT2G38080</ns0:locus>
@@ -60,7 +60,7 @@
     </glyph>
     <glyph id="CALCIUM_PERMEABLE_CNGC" class="macromolecule" compartmentRef="comp_plasma_membrane">
       <label text="Cyclic Nucleotide Channels" />
-      <bbox x="541.95" y="209.65" w="210.38" h="63.65" />
+      <bbox x="541.94" y="209.65" w="210.38" h="63.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="CALCIUM_PERMEABLE_CNGC" compartment="plasma_membrane" mapmanBin="34.2.3">
           <ns0:locus>AT5G15410</ns0:locus>
@@ -70,7 +70,7 @@
     </glyph>
     <glyph id="SLAC1_ANION_CHANNEL" class="macromolecule" compartmentRef="comp_plasma_membrane">
       <label text="Slow Anion Channel (SLAC1)" />
-      <bbox x="784.33" y="218.65" w="217.94" h="45.65" />
+      <bbox x="784.32" y="218.65" w="217.94" h="45.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="SLAC1_ANION_CHANNEL" compartment="plasma_membrane" mapmanBin="34.4.1">
           <ns0:locus>AT1G12480</ns0:locus>
@@ -79,7 +79,7 @@
     </glyph>
     <glyph id="VACUOLAR_V_ATPASE" class="complex" compartmentRef="comp_vacuolar_membrane">
       <label text="Vacuolar V-ATPase Complex" />
-      <bbox x="161.29" y="357.30" w="221.76" h="67.65" />
+      <bbox x="161.30" y="357.30" w="221.74" h="67.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="VACUOLAR_V_ATPASE" compartment="vacuolar_membrane" mapmanBin="34.3.2">
           <ns0:locus>AT1G78900</ns0:locus>
@@ -89,7 +89,7 @@
     </glyph>
     <glyph id="TONOPLAST_PYROPHOSPHATASE" class="macromolecule" compartmentRef="comp_vacuolar_membrane">
       <label text="H+-PPase (AVP1)" />
-      <bbox x="415.05" y="368.30" w="216.95" h="45.65" />
+      <bbox x="415.04" y="368.30" w="216.94" h="45.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="TONOPLAST_PYROPHOSPHATASE" compartment="vacuolar_membrane" mapmanBin="34.3.3">
           <ns0:locus>AT1G15690</ns0:locus>
@@ -98,7 +98,7 @@
     </glyph>
     <glyph id="TONOPLAST_TIPS" class="macromolecule" compartmentRef="comp_vacuolar_membrane">
       <label text="Tonoplast Aquaporins (TIPs)" />
-      <bbox x="664.00" y="359.30" w="216.98" h="63.65" />
+      <bbox x="663.98" y="359.30" w="216.99" h="63.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="TONOPLAST_TIPS" compartment="vacuolar_membrane" mapmanBin="34.1.2">
           <ns0:locus>AT2G36830</ns0:locus>
@@ -118,7 +118,7 @@
     </glyph>
     <glyph id="ABC_TRANSPORTERS_EXPORTERS" class="macromolecule" compartmentRef="comp_vacuolar_membrane">
       <label text="ABC Transporter Exporters" />
-      <bbox x="527.27" y="464.94" w="247.00" h="63.65" />
+      <bbox x="527.27" y="464.94" w="246.99" h="63.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="ABC_TRANSPORTERS_EXPORTERS" compartment="vacuolar_membrane" mapmanBin="34.5.1">
           <ns0:locus>AT2G36910</ns0:locus>
@@ -127,28 +127,28 @@
       </extension>
     </glyph>
     <arc id="arc_0" class="consumption" source="PM_H_ATPASE_AHA" target="INWARD_K_CHANNELS">
-      <start x="353.62" y="135.82" />
-      <end x="385.62" y="135.82" />
+      <start x="353.61" y="135.82" />
+      <end x="385.61" y="135.82" />
     </arc>
     <arc id="arc_1" class="consumption" source="INWARD_K_CHANNELS" target="PLASMA_MEMBRANE_PIPS">
       <start x="394.37" y="169.65" />
       <end x="261.72" y="209.65" />
     </arc>
     <arc id="arc_2" class="consumption" source="CALCIUM_PERMEABLE_CNGC" target="SLAC1_ANION_CHANNEL">
-      <start x="752.33" y="241.47" />
-      <end x="784.33" y="241.47" />
+      <start x="752.32" y="241.47" />
+      <end x="784.32" y="241.47" />
     </arc>
     <arc id="arc_3" class="consumption" source="SLAC1_ANION_CHANNEL" target="OUTWARD_K_CHANNELS">
       <start x="868.21" y="218.65" />
       <end x="802.26" y="158.65" />
     </arc>
     <arc id="arc_4" class="consumption" source="VACUOLAR_V_ATPASE" target="ALMT_MALATE_TRANSPORTER">
-      <start x="307.22" y="424.94" />
+      <start x="307.21" y="424.94" />
       <end x="348.66" y="464.94" />
     </arc>
     <arc id="arc_5" class="consumption" source="TONOPLAST_PYROPHOSPHATASE" target="TONOPLAST_TIPS">
-      <start x="632.00" y="391.12" />
-      <end x="664.00" y="391.12" />
+      <start x="631.98" y="391.12" />
+      <end x="663.98" y="391.12" />
     </arc>
   </map>
 </sbgn>

@@ -15,6 +15,12 @@ import html
 import textwrap
 from typing import Sequence
 
+from .illustrations import (
+    PANEL_RIGHT_MARGIN,
+    PANEL_WIDTH,
+    compute_illustration_panel_x,
+    render_illustrations,
+)
 from .layout import (
     LINE_SPACING,
     SVG_FONT_STACK,
@@ -109,6 +115,21 @@ def _stylesheet() -> str:
           --ppa-accent: #0284c7;
           --ppa-up: #D55E00;
           --ppa-down: #0072B2;
+          --ppa-illust-panel-fill: rgba(15, 23, 42, 0.025);
+          --ppa-illust-panel-stroke: rgba(15, 23, 42, 0.18);
+          --ppa-illust-stroke: #334155;
+          --ppa-illust-membrane: #cbd5e1;
+          --ppa-illust-protein: #e2e8f0;
+          --ppa-illust-accent: #0284c7;
+          --ppa-illust-green: #059669;
+          --ppa-illust-chloroplast: rgba(5, 150, 105, 0.14);
+          --ppa-illust-amber: #b45309;
+          --ppa-illust-mito: rgba(217, 119, 6, 0.14);
+          --ppa-illust-mito-inner: rgba(255, 255, 255, 0.55);
+          --ppa-illust-purple: #7e22ce;
+          --ppa-illust-purple-fill: rgba(126, 34, 206, 0.12);
+          --ppa-illust-blue: #1d4ed8;
+          --ppa-illust-blue-fill: rgba(29, 78, 216, 0.12);
         }}
         :root[data-theme="dark"] {{
           --ppa-bg: #0b0f17;
@@ -123,6 +144,21 @@ def _stylesheet() -> str:
           --ppa-accent: #38bdf8;
           --ppa-up: #ea580c;
           --ppa-down: #38bdf8;
+          --ppa-illust-panel-fill: rgba(255, 255, 255, 0.03);
+          --ppa-illust-panel-stroke: rgba(255, 255, 255, 0.2);
+          --ppa-illust-stroke: #94a3b8;
+          --ppa-illust-membrane: #475569;
+          --ppa-illust-protein: #1e293b;
+          --ppa-illust-accent: #38bdf8;
+          --ppa-illust-green: #34d399;
+          --ppa-illust-chloroplast: rgba(52, 211, 153, 0.15);
+          --ppa-illust-amber: #fbbf24;
+          --ppa-illust-mito: rgba(251, 191, 36, 0.14);
+          --ppa-illust-mito-inner: rgba(15, 23, 42, 0.55);
+          --ppa-illust-purple: #c084fc;
+          --ppa-illust-purple-fill: rgba(192, 132, 252, 0.14);
+          --ppa-illust-blue: #60a5fa;
+          --ppa-illust-blue-fill: rgba(96, 165, 250, 0.15);
         }}
 
         .ppa-canvas {{ fill: var(--ppa-bg, #ffffff); }}
@@ -180,6 +216,27 @@ def _stylesheet() -> str:
           stroke-dasharray: 3 2;
           stroke: var(--ppa-hairline);
         }}
+        .ppa-illustration-layer {{
+          pointer-events: none;
+        }}
+        .ppa-illust-caption {{
+          font-size: 9px;
+          font-weight: 700;
+          letter-spacing: 0.04em;
+          text-transform: uppercase;
+          fill: var(--ppa-ink-soft);
+          text-anchor: middle;
+        }}
+        .ppa-illust-micro {{
+          font-size: 8px;
+          font-weight: 600;
+          fill: var(--ppa-ink-soft);
+          text-anchor: middle;
+        }}
+        svg[data-illustrations="off"] .ppa-illustration-layer,
+        svg.ppa-no-illustrations .ppa-illustration-layer {{
+          display: none;
+        }}
         """
     )
 
@@ -190,6 +247,7 @@ def render_svg(
     projection=None,
     theme: str = "light",
     show_provenance: bool = True,
+    include_illustrations: bool = True,
 ) -> str:
     """Render a LaidOutMap object to a publication-ready vector SVG."""
     canvas = laid_out_map.canvas_box
@@ -197,7 +255,13 @@ def render_svg(
     edges = laid_out_map.edges
     compartments = laid_out_map.compartments
 
-    w = int(canvas.w)
+    base_w = int(canvas.w)
+    w = base_w
+    illust_svg = ""
+    if include_illustrations and compartments:
+        panel_x = compute_illustration_panel_x(laid_out_map)
+        w = max(base_w, int(panel_x + PANEL_WIDTH + PANEL_RIGHT_MARGIN))
+        illust_svg, _ = render_illustrations(laid_out_map)
     h = int(canvas.h)
 
     proj_values = projection.values if projection else {}
@@ -206,7 +270,8 @@ def render_svg(
         f'<svg xmlns="http://www.w3.org/2000/svg" '
         f'xmlns:xlink="http://www.w3.org/1999/xlink" '
         f'viewBox="0 0 {w} {h}" width="{w}" height="{h}" '
-        f'data-theme="{esc(theme)}" data-map-id="{esc(laid_out_map.id)}">'
+        f'data-theme="{esc(theme)}" data-map-id="{esc(laid_out_map.id)}" '
+        f'data-base-width="{base_w}" data-illustrations="{"on" if include_illustrations else "off"}">'
         f"<defs><style>{_stylesheet()}</style>",
         # Arrowhead markers
         '<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" '
@@ -220,6 +285,9 @@ def render_svg(
         "</defs>",
         f'<rect class="ppa-canvas" width="{w}" height="{h}" />',
     ]
+
+    if illust_svg:
+        parts.append(illust_svg)
 
     # Header: Title & Subtitle
     y_cursor = 36.0

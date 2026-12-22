@@ -402,3 +402,132 @@ footer {
   border-radius: 5px;
 }
 .cose-foot:hover { text-decoration: none; filter: brightness(1.05); }
+
+/* Illustration Toggle & Export Controls */
+.ppa-illust-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--ppa-rule);
+  background: var(--ppa-card);
+  color: var(--ppa-ink);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  white-space: nowrap;
+}
+.ppa-illust-toggle:hover {
+  border-color: var(--ppa-accent);
+}
+.ppa-illust-toggle.is-on {
+  background: rgba(56, 189, 248, 0.14);
+  border-color: var(--ppa-accent);
+  color: var(--ppa-accent);
+}
+.ppa-illust-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--ppa-soft);
+}
+.ppa-illust-toggle.is-on .ppa-illust-dot {
+  background: var(--ppa-accent);
+  box-shadow: 0 0 6px var(--ppa-accent);
+}
+.ppa-export-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.ppa-export-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+/* NASA OSDR Study & Metadata Cards */
+.osdr-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 12px;
+  margin: 18px 0 24px;
+}
+.osdr-meta-card {
+  background: var(--ppa-card);
+  border: 1px solid var(--ppa-rule);
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+.osdr-meta-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ppa-soft);
+  margin-bottom: 4px;
+}
+.osdr-meta-val {
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--ppa-ink);
+}
+.osdr-pathway-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 10px;
+  margin: 14px 0 22px;
+}
+.osdr-pathway-row {
+  text-align: left;
+  background: var(--ppa-card);
+  border: 1px solid var(--ppa-rule);
+  border-radius: 10px;
+  padding: 10px 12px;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+  color: var(--ppa-ink);
+}
+.osdr-pathway-row:hover {
+  border-color: var(--ppa-accent);
+}
+.osdr-pathway-row.active {
+  border-color: var(--ppa-accent);
+  background: rgba(56, 189, 248, 0.10);
+}
+.osdr-pw-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+.osdr-pw-title {
+  font-size: 0.85rem;
+  font-weight: 600;
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.osdr-pw-stat {
+  font-size: 0.75rem;
+  color: var(--ppa-soft);
+  white-space: nowrap;
+}
+.osdr-pw-bar-bg {
+  height: 5px;
+  border-radius: 3px;
+  background: var(--ppa-rule);
+  overflow: hidden;
+}
+.osdr-pw-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #0072B2, #D55E00);
+  border-radius: 3px;
+}

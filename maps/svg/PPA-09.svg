@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 920 680" width="920" height="680" data-theme="light" data-map-id="PPA-09"><defs><style>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1014 680" width="1014" height="680" data-theme="light" data-map-id="PPA-09" data-base-width="920" data-illustrations="on"><defs><style>
 :root {
   --ppa-bg: #ffffff;
   --ppa-ink: #0f172a;
@@ -12,6 +12,21 @@
   --ppa-accent: #0284c7;
   --ppa-up: #D55E00;
   --ppa-down: #0072B2;
+  --ppa-illust-panel-fill: rgba(15, 23, 42, 0.025);
+  --ppa-illust-panel-stroke: rgba(15, 23, 42, 0.18);
+  --ppa-illust-stroke: #334155;
+  --ppa-illust-membrane: #cbd5e1;
+  --ppa-illust-protein: #e2e8f0;
+  --ppa-illust-accent: #0284c7;
+  --ppa-illust-green: #059669;
+  --ppa-illust-chloroplast: rgba(5, 150, 105, 0.14);
+  --ppa-illust-amber: #b45309;
+  --ppa-illust-mito: rgba(217, 119, 6, 0.14);
+  --ppa-illust-mito-inner: rgba(255, 255, 255, 0.55);
+  --ppa-illust-purple: #7e22ce;
+  --ppa-illust-purple-fill: rgba(126, 34, 206, 0.12);
+  --ppa-illust-blue: #1d4ed8;
+  --ppa-illust-blue-fill: rgba(29, 78, 216, 0.12);
 }
 :root[data-theme="dark"] {
   --ppa-bg: #0b0f17;
@@ -26,6 +41,21 @@
   --ppa-accent: #38bdf8;
   --ppa-up: #ea580c;
   --ppa-down: #38bdf8;
+  --ppa-illust-panel-fill: rgba(255, 255, 255, 0.03);
+  --ppa-illust-panel-stroke: rgba(255, 255, 255, 0.2);
+  --ppa-illust-stroke: #94a3b8;
+  --ppa-illust-membrane: #475569;
+  --ppa-illust-protein: #1e293b;
+  --ppa-illust-accent: #38bdf8;
+  --ppa-illust-green: #34d399;
+  --ppa-illust-chloroplast: rgba(52, 211, 153, 0.15);
+  --ppa-illust-amber: #fbbf24;
+  --ppa-illust-mito: rgba(251, 191, 36, 0.14);
+  --ppa-illust-mito-inner: rgba(15, 23, 42, 0.55);
+  --ppa-illust-purple: #c084fc;
+  --ppa-illust-purple-fill: rgba(192, 132, 252, 0.14);
+  --ppa-illust-blue: #60a5fa;
+  --ppa-illust-blue-fill: rgba(96, 165, 250, 0.15);
 }
 
 .ppa-canvas { fill: var(--ppa-bg, #ffffff); }
@@ -83,21 +113,48 @@ text { font-family: 'DejaVu Sans', 'Helvetica Neue', Helvetica, Arial, sans-seri
   stroke-dasharray: 3 2;
   stroke: var(--ppa-hairline);
 }
+.ppa-illustration-layer {
+  pointer-events: none;
+}
+.ppa-illust-caption {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  fill: var(--ppa-ink-soft);
+  text-anchor: middle;
+}
+.ppa-illust-micro {
+  font-size: 8px;
+  font-weight: 600;
+  fill: var(--ppa-ink-soft);
+  text-anchor: middle;
+}
+svg[data-illustrations="off"] .ppa-illustration-layer,
+svg.ppa-no-illustrations .ppa-illustration-layer {
+  display: none;
+}
 </style>
 <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="var(--ppa-edge)" /></marker>
 <marker id="inhibit" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><line x1="5" y1="1" x2="5" y2="9" stroke="var(--ppa-edge)" stroke-width="2" /></marker>
 </defs>
-<rect class="ppa-canvas" width="920" height="680" />
+<rect class="ppa-canvas" width="1014" height="680" />
+<g id="ppa-illustrations" class="ppa-illustration-layer" aria-hidden="true">
+<line x1="804.6" y1="236.5" x2="818.6" y2="236.5" stroke="var(--ppa-illust-panel-stroke)" stroke-width="1.2" stroke-dasharray="2 2" />
+<g class="ppa-illust-card"><rect x="820.6" y="62.0" width="176.0" height="348.9" rx="10" fill="var(--ppa-illust-panel-fill)" stroke="var(--ppa-illust-panel-stroke)" stroke-width="1" stroke-dasharray="3 3" /><text class="ppa-illust-caption" x="908.6" y="402.9">Cytosolic Enzyme Surface</text></g><g class="ppa-illust-protein"><circle cx="900.6" cy="226.5" r="7" fill="var(--ppa-illust-protein)" stroke="var(--ppa-illust-green)" stroke-width="1.0" /><circle cx="916.6" cy="226.5" r="7" fill="var(--ppa-illust-protein)" stroke="var(--ppa-illust-green)" stroke-width="1.0" /><circle cx="898.6" cy="237.5" r="7" fill="var(--ppa-illust-protein)" stroke="var(--ppa-illust-green)" stroke-width="1.0" /><circle cx="918.6" cy="237.5" r="7" fill="var(--ppa-illust-protein)" stroke="var(--ppa-illust-green)" stroke-width="1.0" /><circle cx="908.6" cy="223.5" r="6.5" fill="var(--ppa-illust-protein)" stroke="var(--ppa-illust-green)" stroke-width="1.0" /><circle cx="908.6" cy="240.5" r="6.5" fill="var(--ppa-illust-protein)" stroke="var(--ppa-illust-green)" stroke-width="1.0" /><circle cx="908.6" cy="232.5" r="5.5" fill="var(--ppa-illust-green)" opacity="0.45" /></g>
+<line x1="782.4" y1="495.8" x2="818.6" y2="495.8" stroke="var(--ppa-illust-panel-stroke)" stroke-width="1.2" stroke-dasharray="2 2" />
+<g class="ppa-illust-card"><rect x="820.6" y="428.9" width="176.0" height="133.6" rx="10" fill="var(--ppa-illust-panel-fill)" stroke="var(--ppa-illust-panel-stroke)" stroke-width="1" stroke-dasharray="3 3" /><text class="ppa-illust-caption" x="908.6" y="554.6">Nuclear Envelope &amp; TF</text></g><g class="ppa-illust-organelle"><ellipse cx="908.6" cy="491.8" rx="44.0" ry="28.0" fill="var(--ppa-illust-purple-fill)" stroke="var(--ppa-illust-purple)" stroke-width="1.6" stroke-dasharray="10 4" /><circle cx="920.6" cy="488.8" r="9" fill="var(--ppa-illust-purple)" opacity="0.32" /><path d="M 880.6 495.8 Q 890.6 481.8 900.6 495.8 T 918.6 495.8" fill="none" stroke="var(--ppa-illust-purple)" stroke-width="1.3" opacity="0.75" /></g>
+</g>
 <text class="ppa-title" x="40.0" y="36.0">Phytohormone Networks &amp; Crosstalk</text>
 <text class="ppa-subtitle" x="40.0" y="56.0">Core biosynthetic modules and derepression signaling circuits for Auxin, ABA, JA, GA, and Ethylene</text>
 <rect class="ppa-compartment-band" x="14.0" y="62.0" width="788.6" height="348.9" />
 <text class="ppa-compartment-title" x="28.0" y="80.0">Cytosol</text>
 <rect class="ppa-compartment-band" x="36.2" y="428.9" width="744.3" height="133.6" />
 <text class="ppa-compartment-title" x="50.2" y="446.9">Nucleus</text>
-<path d="M 278.5 135.8 L 310.5 135.8" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
-<text class="ppa-edge-label" x="294.5" y="131.8">IAA</text>
-<path d="M 502.8 135.8 L 534.8 135.8" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
-<text class="ppa-edge-label" x="518.8" y="131.8">Auxin Gradient</text>
+<path d="M 277.9 135.8 L 309.9 135.8" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="293.9" y="131.8">IAA</text>
+<path d="M 503.4 135.8 L 535.4 135.8" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="519.4" y="131.8">Auxin Gradient</text>
 <path d="M 264.9 243.5 L 296.9 243.5" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
 <text class="ppa-edge-label" x="280.9" y="239.5">(+)-Abscisic Acid</text>
 <path d="M 394.9 211.6 C 394.9 185.6, 642.5 185.6, 642.5 209.6" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
@@ -106,30 +163,30 @@ text { font-family: 'DejaVu Sans', 'Helvetica Neue', Helvetica, Arial, sans-seri
 <text class="ppa-edge-label" x="270.6" y="289.3">(+)-7-iso-JA-Ile</text>
 <path d="M 521.5 351.1 L 553.5 351.1" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
 <text class="ppa-edge-label" x="537.5" y="347.1">26S JAZ Degradation</text>
-<path d="M 162.2 468.9 C 162.2 444.9, 654.5 444.9, 654.5 470.9" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<path d="M 162.1 468.9 C 162.1 444.9, 654.5 444.9, 654.5 470.9" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
 <text class="ppa-edge-label" x="408.3" y="440.9">DELLA Destruction</text>
 <path d="M 522.5 502.8 L 554.5 502.8" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
 <text class="ppa-edge-label" x="538.5" y="498.8">EIN2 C-term Cleavage</text>
 <g class="ppa-node complex " id="node-AUXIN_BIOSYNTHESIS" data-node-id="AUXIN_BIOSYNTHESIS" data-loci="AT1G70560,AT4G32540" data-bin="17.1.1">
-<rect x="77.2" y="102.0" width="201.3" height="67.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
-<text class="ppa-label" x="177.9" y="120.0">Auxin Biosynthesis (IPyA)</text>
-<text class="ppa-sub" x="177.9" y="135.4">BIN 17.1.1 TAA1 &amp; YUCCA Flavin MO</text>
-<g class="ppa-subunit" data-locus="AT1G70560"><rect x="139.9" y="149.6" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="157.9" y="160.1">TAA1</text></g>
-<g class="ppa-subunit" data-locus="AT4G32540"><rect x="179.9" y="149.6" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="197.9" y="160.1">YUC1</text></g>
+<rect x="76.6" y="102.0" width="201.3" height="67.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="177.3" y="120.0">Auxin Biosynthesis (IPyA)</text>
+<text class="ppa-sub" x="177.3" y="135.4">BIN 17.1.1 TAA1 &amp; YUCCA Flavin MO</text>
+<g class="ppa-subunit" data-locus="AT1G70560"><rect x="139.3" y="149.6" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="157.3" y="160.1">TAA1</text></g>
+<g class="ppa-subunit" data-locus="AT4G32540"><rect x="179.3" y="149.6" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="197.3" y="160.1">YUC1</text></g>
 </g>
 <g class="ppa-node family " id="node-PIN_POLAR_TRANSPORTERS" data-node-id="PIN_POLAR_TRANSPORTERS" data-loci="AT1G73590,AT5G57090" data-bin="34.6">
-<rect x="310.5" y="104.0" width="192.3" height="63.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<rect x="309.9" y="104.0" width="193.5" height="63.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
 <text class="ppa-label" x="406.7" y="122.0">PIN Auxin Efflux Carriers</text>
 <text class="ppa-sub" x="406.7" y="137.4">BIN 34.6 PIN1 / PIN2 Polar Polarity</text>
 <rect class="ppa-family-tile" x="394.7" y="151.6" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
 <rect class="ppa-family-tile" x="406.7" y="151.6" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
 </g>
 <g class="ppa-node complex " id="node-AUXIN_RECEPTOR_TIR1" data-node-id="AUXIN_RECEPTOR_TIR1" data-loci="AT3G62980,AT1G59750" data-bin="30.1.1">
-<rect x="534.8" y="102.0" width="204.6" height="67.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
-<text class="ppa-label" x="637.1" y="120.0">TIR1 / AFB Core &amp; Aux/IAA</text>
-<text class="ppa-sub" x="637.1" y="135.4">BIN 30.1.1 SCFTIR1 Auxin Receptor</text>
-<g class="ppa-subunit" data-locus="AT3G62980"><rect x="599.1" y="149.6" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="617.1" y="160.1">TIR1</text></g>
-<g class="ppa-subunit" data-locus="AT1G59750"><rect x="639.1" y="149.6" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="657.1" y="160.1">ARF5</text></g>
+<rect x="535.4" y="102.0" width="204.6" height="67.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="637.7" y="120.0">TIR1 / AFB Core &amp; Aux/IAA</text>
+<text class="ppa-sub" x="637.7" y="135.4">BIN 30.1.1 SCFTIR1 Auxin Receptor</text>
+<g class="ppa-subunit" data-locus="AT3G62980"><rect x="599.7" y="149.6" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="617.7" y="160.1">TIR1</text></g>
+<g class="ppa-subunit" data-locus="AT1G59750"><rect x="639.7" y="149.6" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="657.7" y="160.1">ARF5</text></g>
 </g>
 <g class="ppa-node simple " id="node-ABA_BIOSYNTHESIS_NCED3" data-node-id="ABA_BIOSYNTHESIS_NCED3" data-loci="AT3G14440" data-bin="17.2.1">
 <rect x="56.5" y="220.6" width="208.5" height="45.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
@@ -174,11 +231,11 @@ text { font-family: 'DejaVu Sans', 'Helvetica Neue', Helvetica, Arial, sans-seri
 </g>
 <g class="ppa-node complex " id="node-GA_GID1_DELLA_CASCADE" data-node-id="GA_GID1_DELLA_CASCADE" data-loci="AT3G05120,AT1G14920,AT2G43790" data-bin="30.4.1">
 <rect x="62.2" y="468.9" width="199.9" height="67.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
-<text class="ppa-label" x="162.2" y="486.9">Gibberellin GID1 &amp; DELLA</text>
-<text class="ppa-sub" x="162.2" y="502.3">BIN 30.4.1 GAI / RGA Derepression</text>
-<g class="ppa-subunit" data-locus="AT3G05120"><rect x="107.4" y="516.6" width="42.5" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="128.7" y="527.1">GID1A</text></g>
-<g class="ppa-subunit" data-locus="AT1G14920"><rect x="153.9" y="516.6" width="29.5" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="168.7" y="527.1">GAI</text></g>
-<g class="ppa-subunit" data-locus="AT2G43790"><rect x="187.4" y="516.6" width="29.5" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="202.2" y="527.1">RGA</text></g>
+<text class="ppa-label" x="162.1" y="486.9">Gibberellin GID1 &amp; DELLA</text>
+<text class="ppa-sub" x="162.1" y="502.3">BIN 30.4.1 GAI / RGA Derepression</text>
+<g class="ppa-subunit" data-locus="AT3G05120"><rect x="107.4" y="516.6" width="42.5" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="128.6" y="527.1">GID1A</text></g>
+<g class="ppa-subunit" data-locus="AT1G14920"><rect x="153.9" y="516.6" width="29.5" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="168.6" y="527.1">GAI</text></g>
+<g class="ppa-subunit" data-locus="AT2G43790"><rect x="187.4" y="516.6" width="29.5" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="202.1" y="527.1">RGA</text></g>
 </g>
 <g class="ppa-node complex " id="node-ETHYLENE_ETR1_EIN2" data-node-id="ETHYLENE_ETR1_EIN2" data-loci="AT1G66340,AT5G03280" data-bin="30.5.1">
 <rect x="294.1" y="468.9" width="228.4" height="67.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />

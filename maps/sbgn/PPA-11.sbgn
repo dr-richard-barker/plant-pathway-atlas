@@ -4,15 +4,15 @@
     <bbox x="-18.00" y="0.00" w="920.00" h="680.00" />
     <glyph id="comp_endoplasmic_reticulum" class="compartment">
       <label text="Endoplasmic Reticulum" />
-      <bbox x="44.64" y="62.00" w="741.58" h="133.65" />
+      <bbox x="44.64" y="62.00" w="741.57" h="133.65" />
     </glyph>
     <glyph id="comp_cytosol" class="compartment">
       <label text="Cytosol" />
-      <bbox x="14.00" y="213.65" w="802.86" h="241.30" />
+      <bbox x="14.00" y="213.65" w="802.85" h="241.30" />
     </glyph>
     <glyph id="comp_vacuole" class="compartment">
       <label text="Vacuole" />
-      <bbox x="28.82" y="472.94" w="773.22" h="133.65" />
+      <bbox x="28.82" y="472.94" w="773.21" h="133.65" />
     </glyph>
     <glyph id="RIBOSOME_TRANSLATION" class="complex" compartmentRef="comp_endoplasmic_reticulum">
       <label text="Cytosolic Ribosome Core" />
@@ -54,7 +54,7 @@
     </glyph>
     <glyph id="UBIQUITIN_E2_CONJUGATING" class="macromolecule" compartmentRef="comp_cytosol">
       <label text="Ubiquitin-Conjugating E2" />
-      <bbox x="321.92" y="255.65" w="195.56" h="63.65" />
+      <bbox x="321.92" y="255.65" w="195.57" h="63.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="UBIQUITIN_E2_CONJUGATING" compartment="cytosol" mapmanBin="29.2.2">
           <ns0:locus>AT1G14400</ns0:locus>
@@ -84,7 +84,7 @@
     </glyph>
     <glyph id="PROTEASOME_20S_BARREL" class="complex" compartmentRef="comp_cytosol">
       <label text="20S Proteolytic Barrel" />
-      <bbox x="275.90" y="361.30" w="245.41" h="67.65" />
+      <bbox x="275.90" y="361.30" w="245.40" h="67.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="PROTEASOME_20S_BARREL" compartment="cytosol" mapmanBin="29.3.2">
           <ns0:locus>AT2G27020</ns0:locus>
@@ -94,7 +94,7 @@
     </glyph>
     <glyph id="PROTEASOME_19S_LID" class="complex" compartmentRef="comp_cytosol">
       <label text="19S Regulatory Particle" />
-      <bbox x="553.31" y="361.30" w="237.55" h="67.65" />
+      <bbox x="553.30" y="361.30" w="237.55" h="67.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="PROTEASOME_19S_LID" compartment="cytosol" mapmanBin="29.3.1">
           <ns0:locus>AT2G20580</ns0:locus>
@@ -123,7 +123,7 @@
     </glyph>
     <glyph id="VACUOLAR_VPE_PROTEASES" class="macromolecule" compartmentRef="comp_vacuole">
       <label text="Vacuolar Processing Enzymes" />
-      <bbox x="548.48" y="523.94" w="227.56" h="45.65" />
+      <bbox x="548.47" y="523.94" w="227.55" h="45.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="VACUOLAR_VPE_PROTEASES" compartment="vacuole" mapmanBin="29.4.3">
           <ns0:locus>AT4G32940</ns0:locus>
@@ -139,8 +139,8 @@
       <end x="540.55" y="135.82" />
     </arc>
     <arc id="arc_2" class="consumption" source="PDI_DISULFIDE_ISOMERASE" target="UBIQUITIN_E1_ACTIVATING">
-      <start x="580.97" y="158.65" />
-      <end x="258.57" y="264.65" />
+      <start x="580.96" y="158.65" />
+      <end x="258.56" y="264.65" />
     </arc>
     <arc id="arc_3" class="consumption" source="UBIQUITIN_E1_ACTIVATING" target="UBIQUITIN_E2_CONJUGATING">
       <start x="289.92" y="287.47" />
@@ -155,11 +155,11 @@
       <end x="663.88" y="361.30" />
     </arc>
     <arc id="arc_6" class="consumption" source="PROTEASOME_19S_LID" target="PROTEASOME_20S_BARREL">
-      <start x="553.31" y="395.12" />
-      <end x="521.31" y="395.12" />
+      <start x="553.30" y="395.12" />
+      <end x="521.30" y="395.12" />
     </arc>
     <arc id="arc_7" class="consumption" source="PROTEASOME_19S_LID" target="DEUBIQUITINATING_ENZYMES">
-      <start x="553.31" y="395.12" />
+      <start x="553.30" y="395.12" />
       <end x="243.90" y="395.12" />
     </arc>
     <arc id="arc_8" class="consumption" source="ATG1_KINASE_INITIATION" target="ATG8_AUTOPHAGOSOME">
@@ -167,8 +167,8 @@
       <end x="283.65" y="546.77" />
     </arc>
     <arc id="arc_9" class="consumption" source="ATG8_AUTOPHAGOSOME" target="VACUOLAR_VPE_PROTEASES">
-      <start x="516.48" y="546.77" />
-      <end x="548.48" y="546.77" />
+      <start x="516.47" y="546.77" />
+      <end x="548.47" y="546.77" />
     </arc>
   </map>
 </sbgn>

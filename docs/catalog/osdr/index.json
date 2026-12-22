@@ -1,0 +1,194 @@
+{
+  "studies": [
+    {
+      "osd_id": "OSD-37",
+      "glds_id": "GLDS-37",
+      "title": "Comparison of the spaceflight transcriptome of four commonly used Arabidopsis thaliana ecotypes",
+      "description": "This experiment compared the spaceflight transcriptomes of four commonly used natural variants (ecotypes) of Arabidopsis thaliana using RNAseq. In nature, Arabidopsis is a native of Europe/Asia/Northwestern Africa and is found across the globe growing in a wide range of environments. The geographical spread of these various populations has led to a slow divergence leading to distinct ecotypes. Understanding the impact of this ecotypic variability is an important factor when using Arabidopsis as a model. Seeds of the ecotypes Col_0, Ler-2, Ws-2 and Cvi-0 were flown to the International Space St...",
+      "organism": "Arabidopsis thaliana",
+      "assay_type": "RNA-Seq",
+      "assay_technology": "RNA Sequencing (RNA-Seq)",
+      "mission": "SpaceX-4",
+      "flight_program": "International Space Station (ISS)",
+      "project_id": "BRIC-19",
+      "tissue": "Leaf / Rosette",
+      "age": "8 days",
+      "hardware": "BRIC (Biological Research in Canisters)",
+      "illumination": "Dark (Etiolated)",
+      "factors": [
+        "Spaceflight",
+        "Ecotype"
+      ],
+      "sample_count": 56,
+      "osdr_url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-37",
+      "source_file": "GLDS-37_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv",
+      "source_file_url": "https://osdr.nasa.gov/geode-py/ws/studies/OSD-37/download?source=datamanager&file=GLDS-37_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv",
+      "num_contrasts": 12,
+      "top_pathways": [
+        {
+          "id": "PPA-14",
+          "title": "Root Radial Transport & Casparian Strip Barrier",
+          "significant_nodes": 9,
+          "mean_abs_log2fc": 0.7139
+        },
+        {
+          "id": "PPA-10",
+          "title": "Biotic & Abiotic Stress Pathways",
+          "significant_nodes": 8,
+          "mean_abs_log2fc": 0.8013
+        },
+        {
+          "id": "PPA-01",
+          "title": "Central Metabolism Overview",
+          "significant_nodes": 7,
+          "mean_abs_log2fc": 0.2205
+        }
+      ],
+      "bundle_path": "catalog/osdr/OSD-37.json",
+      "page_path": "osdr/OSD-37.html"
+    },
+    {
+      "osd_id": "OSD-38",
+      "glds_id": "GLDS-38",
+      "title": "Proteomics and Transcriptomics analysis of Arabidopsis Seedlings in Microgravity",
+      "description": "On Earth plants are constantly exposed to a gravitational field of 1G. Gravity affects a plant in every step of its development. Germinating seedlings orient their radicle and hypocotyl and growing plants position organs at a specific Gravitropic Set-point Angle dictated by the asymmetric distribution of auxin depending on the gravity vector. Hence gravitropism is one of the fundamental growth responses in plants. For any experiment studying the effects of gravity on plants, the ultimate control is the microgravity in space. In this study, Arabidopsis seeds were flown to the International Spac...",
+      "organism": "Arabidopsis thaliana",
+      "assay_type": "Proteomics",
+      "assay_technology": "mass spectrometry RNA Sequencing (RNA-Seq)",
+      "mission": "SpaceX-5",
+      "flight_program": "International Space Station (ISS)",
+      "project_id": "BRIC-20",
+      "tissue": "Shoot / Hypocotyl",
+      "age": "3 days",
+      "hardware": "BRIC (Biological Research in Canisters)",
+      "illumination": "Dark (Etiolated)",
+      "factors": [
+        "Spaceflight",
+        "Sample Preservation Method"
+      ],
+      "sample_count": 24,
+      "osdr_url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-38",
+      "source_file": "GLDS-38_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv",
+      "source_file_url": "https://osdr.nasa.gov/geode-py/ws/studies/OSD-38/download?source=datamanager&file=GLDS-38_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv",
+      "num_contrasts": 6,
+      "top_pathways": [
+        {
+          "id": "PPA-08",
+          "title": "Specialized & Secondary Metabolism",
+          "significant_nodes": 10,
+          "mean_abs_log2fc": 2.2308
+        },
+        {
+          "id": "PPA-14",
+          "title": "Root Radial Transport & Casparian Strip Barrier",
+          "significant_nodes": 9,
+          "mean_abs_log2fc": 1.1085
+        },
+        {
+          "id": "PPA-13",
+          "title": "Phloem Vasculature Sucrose & Nutrient Transport",
+          "significant_nodes": 9,
+          "mean_abs_log2fc": 0.8732
+        }
+      ],
+      "bundle_path": "catalog/osdr/OSD-38.json",
+      "page_path": "osdr/OSD-38.html"
+    },
+    {
+      "osd_id": "OSD-218",
+      "glds_id": "GLDS-218",
+      "title": "Plant development on ISS differs from the development on the ground and is influenced by the genetic background",
+      "description": "The development of Col-0 and WS plants on orbit differs from that on the ground as demonstrated by the comparison of the gene expression profiles between 4 days old to 8 days old plant in the two environments. The Col-0 plants used different genes reflecting different physiological processes than WS plants, suggesting the role of the genetic background in the developmental decisions. The 4 days old Col-0 plant in orbit showed deficit in wax and suberin production relatively to the 8 days old plants, the difference unregistered on the ground. There was more dramatic difference in the overexpres...",
+      "organism": "Arabidopsis thaliana",
+      "assay_type": "RNA-Seq",
+      "assay_technology": "RNA Sequencing (RNA-Seq)",
+      "mission": "SpaceX-5",
+      "flight_program": "International Space Station (ISS)",
+      "project_id": "APEX03-2",
+      "tissue": "Root",
+      "age": "4 days old",
+      "hardware": "Veggie",
+      "illumination": "Controlled LED Photoperiod",
+      "factors": [
+        "Age",
+        "Spaceflight",
+        "Cultivar"
+      ],
+      "sample_count": 32,
+      "osdr_url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-218",
+      "source_file": "GLDS-218_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv",
+      "source_file_url": "https://osdr.nasa.gov/geode-py/ws/studies/OSD-218/download?source=datamanager&file=GLDS-218_rna_seq_differential_expression_rRNArm_GLbulkRNAseq.csv",
+      "num_contrasts": 12,
+      "top_pathways": [
+        {
+          "id": "PPA-08",
+          "title": "Specialized & Secondary Metabolism",
+          "significant_nodes": 9,
+          "mean_abs_log2fc": 1.0874
+        },
+        {
+          "id": "PPA-14",
+          "title": "Root Radial Transport & Casparian Strip Barrier",
+          "significant_nodes": 8,
+          "mean_abs_log2fc": 0.7269
+        },
+        {
+          "id": "PPA-07",
+          "title": "Nitrogen & Sulfur Primary Assimilation",
+          "significant_nodes": 8,
+          "mean_abs_log2fc": 0.5467
+        }
+      ],
+      "bundle_path": "catalog/osdr/OSD-218.json",
+      "page_path": "osdr/OSD-218.html"
+    },
+    {
+      "osd_id": "OSD-427",
+      "glds_id": "GLDS-427",
+      "title": "Characterizing Epigenetic Changes in Methylation Mutants (elp2-5 and met1-7) in Response to Spaceflight. [RNA-Seq]",
+      "description": "Epigenetic changes in the DNA methylome are increasingly shown to play an integral role in regulating gene expression necessary for plants adaption to environmental stressors. Plants subjected to the novel environment of spaceflight onboard the International Space Station (ISS), show stress-related transcriptomic changes most notably associated with pathogen stress response. Here, we investigate how known terrestrial stress associated epigenetic modulations might play a role in spaceflight adaptation. To examine the role of 5mCyt in spaceflight adaptation, the APEX04-EPEX experiment conducted ...",
+      "organism": "Arabidopsis thaliana",
+      "assay_type": "RNA-Seq",
+      "assay_technology": "RNA Sequencing (RNA-Seq)",
+      "mission": "SpaceX-10",
+      "flight_program": "International Space Station (ISS)",
+      "project_id": "APEX-04",
+      "tissue": "Root",
+      "age": "11 days",
+      "hardware": "Veggie",
+      "illumination": "Continuous Light",
+      "factors": [
+        "Spaceflight",
+        "Genotype",
+        "Organism part"
+      ],
+      "sample_count": 48,
+      "osdr_url": "https://osdr.nasa.gov/bio/repo/data/studies/OSD-427",
+      "source_file": "GLDS-427_rna_seq_differential_expression.csv",
+      "source_file_url": "https://osdr.nasa.gov/geode-py/ws/studies/OSD-427/download?source=datamanager&file=GLDS-427_rna_seq_differential_expression.csv",
+      "num_contrasts": 12,
+      "top_pathways": [
+        {
+          "id": "PPA-04",
+          "title": "Cellular Respiration & Mitochondrial ETC",
+          "significant_nodes": 8,
+          "mean_abs_log2fc": 0.2335
+        },
+        {
+          "id": "PPA-05",
+          "title": "Reactive Oxygen Species (ROS) & Redox Homeostasis",
+          "significant_nodes": 8,
+          "mean_abs_log2fc": 0.1593
+        },
+        {
+          "id": "PPA-01",
+          "title": "Central Metabolism Overview",
+          "significant_nodes": 7,
+          "mean_abs_log2fc": 0.2606
+        }
+      ],
+      "bundle_path": "catalog/osdr/OSD-427.json",
+      "page_path": "osdr/OSD-427.html"
+    }
+  ]
+}

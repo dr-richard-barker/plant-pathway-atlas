@@ -8,11 +8,11 @@
     </glyph>
     <glyph id="comp_guard_cell_cytosol" class="compartment">
       <label text="Guard Cell Cytosol" />
-      <bbox x="132.63" y="213.65" w="757.57" h="241.30" />
+      <bbox x="132.63" y="213.65" w="757.56" h="241.30" />
     </glyph>
     <glyph id="comp_vacuole" class="compartment">
       <label text="Vacuole" />
-      <bbox x="136.34" y="472.94" w="750.15" h="133.65" />
+      <bbox x="136.33" y="472.94" w="750.15" h="133.65" />
     </glyph>
     <glyph id="PHOT1_PHOT2_SENSORS" class="complex" compartmentRef="comp_guard_cell_plasma_membrane">
       <label text="Phototropins (PHOT1/2)" />
@@ -26,7 +26,7 @@
     </glyph>
     <glyph id="PM_PROTON_PUMP_AHA" class="complex" compartmentRef="comp_guard_cell_plasma_membrane">
       <label text="PM H+-ATPase (AHA1/2)" />
-      <bbox x="273.05" y="102.00" w="218.10" h="67.65" />
+      <bbox x="273.05" y="102.00" w="218.09" h="67.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="PM_PROTON_PUMP_AHA" compartment="guard_cell_plasma_membrane" mapmanBin="34.3.1">
           <ns0:locus>AT2G18960</ns0:locus>
@@ -36,7 +36,7 @@
     </glyph>
     <glyph id="INWARD_POTASSIUM_KAT" class="macromolecule" compartmentRef="comp_guard_cell_plasma_membrane">
       <label text="Inward K+ (KAT1 / KAT2)" />
-      <bbox x="523.15" y="104.00" w="234.25" h="63.65" />
+      <bbox x="523.15" y="104.00" w="234.24" h="63.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="INWARD_POTASSIUM_KAT" compartment="guard_cell_plasma_membrane" mapmanBin="34.2.1">
           <ns0:locus>AT5G46240</ns0:locus>
@@ -46,7 +46,7 @@
     </glyph>
     <glyph id="AQUAPORIN_WATER_INFLUX" class="macromolecule" compartmentRef="comp_guard_cell_plasma_membrane">
       <label text="Aquaporins (PIP2;1)" />
-      <bbox x="789.40" y="113.00" w="193.43" h="45.65" />
+      <bbox x="789.39" y="113.00" w="193.43" h="45.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="AQUAPORIN_WATER_INFLUX" compartment="guard_cell_plasma_membrane" mapmanBin="34.1.1">
           <ns0:locus>AT3G53420</ns0:locus>
@@ -55,7 +55,7 @@
     </glyph>
     <glyph id="BLUS1_KINASE_RELAY" class="complex" compartmentRef="comp_guard_cell_cytosol">
       <label text="BLUS1 Kinase &amp; 14-3-3" />
-      <bbox x="183.40" y="253.65" w="207.58" h="67.65" />
+      <bbox x="183.41" y="253.65" w="207.57" h="67.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="BLUS1_KINASE_RELAY" compartment="guard_cell_cytosol" mapmanBin="30.1.6">
           <ns0:locus>AT4G14480</ns0:locus>
@@ -83,7 +83,7 @@
     </glyph>
     <glyph id="PYR_ABA_RECEPTOR_HUB" class="complex" compartmentRef="comp_guard_cell_cytosol">
       <label text="PYR/PYL &amp; PP2C (ABI1)" />
-      <bbox x="158.63" y="361.30" w="202.42" h="67.65" />
+      <bbox x="158.63" y="361.30" w="202.41" h="67.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="PYR_ABA_RECEPTOR_HUB" compartment="guard_cell_cytosol" mapmanBin="30.2.1">
           <ns0:locus>AT5G05440</ns0:locus>
@@ -93,7 +93,7 @@
     </glyph>
     <glyph id="OST1_SNRK2_KINASE" class="macromolecule" compartmentRef="comp_guard_cell_cytosol">
       <label text="OST1 / SnRK2.6 Kinase" />
-      <bbox x="393.05" y="372.30" w="232.41" h="45.65" />
+      <bbox x="393.05" y="372.30" w="232.40" h="45.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="OST1_SNRK2_KINASE" compartment="guard_cell_cytosol" mapmanBin="30.2.2">
           <ns0:locus>AT4G33950</ns0:locus>
@@ -112,7 +112,7 @@
     </glyph>
     <glyph id="SLAC1_ANION_CHANNELS" class="complex" compartmentRef="comp_vacuole">
       <label text="SLAC1 / SLAH3 Anion Vent" />
-      <bbox x="162.34" y="512.94" w="204.44" h="67.65" />
+      <bbox x="162.33" y="512.94" w="204.44" h="67.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="SLAC1_ANION_CHANNELS" compartment="vacuole" mapmanBin="34.4.1">
           <ns0:locus>AT1G12480</ns0:locus>
@@ -131,7 +131,7 @@
     </glyph>
     <glyph id="TURGOR_COLLAPSE_CLOSURE" class="macromolecule" compartmentRef="comp_vacuole">
       <label text="Stomatal Pore Closure" />
-      <bbox x="651.55" y="523.94" w="208.94" h="45.65" />
+      <bbox x="651.54" y="523.94" w="208.94" h="45.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="TURGOR_COLLAPSE_CLOSURE" compartment="vacuole" mapmanBin="33.3.1">
           <ns0:locus>AT4G33950</ns0:locus>
@@ -159,8 +159,8 @@
       <end x="645.18" y="287.47" />
     </arc>
     <arc id="arc_5" class="consumption" source="INWARD_POTASSIUM_KAT" target="AQUAPORIN_WATER_INFLUX">
-      <start x="757.40" y="135.82" />
-      <end x="789.40" y="135.82" />
+      <start x="757.39" y="135.82" />
+      <end x="789.39" y="135.82" />
     </arc>
     <arc id="arc_6" class="consumption" source="PYR_ABA_RECEPTOR_HUB" target="OST1_SNRK2_KINASE">
       <start x="361.05" y="395.12" />
@@ -179,8 +179,8 @@
       <end x="398.77" y="546.77" />
     </arc>
     <arc id="arc_10" class="consumption" source="OUTWARD_POTASSIUM_GORK" target="TURGOR_COLLAPSE_CLOSURE">
-      <start x="619.55" y="546.77" />
-      <end x="651.55" y="546.77" />
+      <start x="619.54" y="546.77" />
+      <end x="651.54" y="546.77" />
     </arc>
   </map>
 </sbgn>

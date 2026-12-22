@@ -8,11 +8,11 @@
     </glyph>
     <glyph id="comp_mitochondrial_inner_membrane" class="compartment">
       <label text="Mitochondrial Inner Membrane" />
-      <bbox x="14.00" y="213.65" w="767.37" h="452.59" />
+      <bbox x="14.00" y="213.65" w="767.36" h="452.59" />
     </glyph>
     <glyph id="TCA_SUBSTRATE_CORE" class="complex" compartmentRef="comp_mitochondrial_matrix">
       <label text="Citrate Synthase &amp; Aconitase" />
-      <bbox x="62.18" y="102.00" w="225.44" h="67.65" />
+      <bbox x="62.18" y="102.00" w="225.45" h="67.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="TCA_SUBSTRATE_CORE" compartment="mitochondrial_matrix" mapmanBin="8.1">
           <ns0:locus>AT3G58750</ns0:locus>
@@ -22,7 +22,7 @@
     </glyph>
     <glyph id="TCA_DEHYDROGENASES" class="complex" compartmentRef="comp_mitochondrial_matrix">
       <label text="IDH &amp; 2-OGDH Complexes" />
-      <bbox x="319.62" y="102.00" w="200.60" h="67.65" />
+      <bbox x="319.63" y="102.00" w="200.60" h="67.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="TCA_DEHYDROGENASES" compartment="mitochondrial_matrix" mapmanBin="8.2">
           <ns0:locus>AT4G35260</ns0:locus>
@@ -32,7 +32,7 @@
     </glyph>
     <glyph id="MALATE_FUMARATE_POOL" class="complex" compartmentRef="comp_mitochondrial_matrix">
       <label text="Fumarase &amp; Malate DH" />
-      <bbox x="552.22" y="102.00" w="180.97" h="67.65" />
+      <bbox x="552.22" y="102.00" w="180.96" h="67.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="MALATE_FUMARATE_POOL" compartment="mitochondrial_matrix" mapmanBin="8.3">
           <ns0:locus>AT2G47310</ns0:locus>
@@ -66,7 +66,7 @@
     </glyph>
     <glyph id="COMPLEX_II_SDH" class="complex" compartmentRef="comp_mitochondrial_inner_membrane">
       <label text="Complex II (Succinate DH)" />
-      <bbox x="527.94" y="253.65" w="202.98" h="67.65" />
+      <bbox x="527.93" y="253.65" w="202.98" h="67.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="COMPLEX_II_SDH" compartment="mitochondrial_inner_membrane" mapmanBin="9.2">
           <ns0:locus>AT5G66760</ns0:locus>
@@ -77,7 +77,7 @@
     </glyph>
     <glyph id="AOX_ALTERNATIVE_OXIDASE" class="macromolecule" compartmentRef="comp_mitochondrial_inner_membrane">
       <label text="Alternative Oxidase (AOX)" />
-      <bbox x="64.74" y="361.30" w="204.22" h="63.65" />
+      <bbox x="64.75" y="361.30" w="204.21" h="63.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="AOX_ALTERNATIVE_OXIDASE" compartment="mitochondrial_inner_membrane" mapmanBin="9.5">
           <ns0:locus>AT3G22370</ns0:locus>
@@ -87,7 +87,7 @@
     </glyph>
     <glyph id="UBIQUINONE_POOL" class="macromolecule" compartmentRef="comp_mitochondrial_inner_membrane">
       <label text="Ubiquinone Pool (Q/QH2)" />
-      <bbox x="300.96" y="370.30" w="194.93" h="45.65" />
+      <bbox x="300.95" y="370.30" w="194.93" h="45.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="UBIQUINONE_POOL" compartment="mitochondrial_inner_membrane" mapmanBin="9.4">
           <ns0:locus>AT1G78510</ns0:locus>
@@ -96,7 +96,7 @@
     </glyph>
     <glyph id="UNCOUPLING_PROTEINS" class="macromolecule" compartmentRef="comp_mitochondrial_inner_membrane">
       <label text="Plant Uncoupling Proteins" />
-      <bbox x="527.89" y="361.30" w="202.74" h="63.65" />
+      <bbox x="527.88" y="361.30" w="202.74" h="63.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="UNCOUPLING_PROTEINS" compartment="mitochondrial_inner_membrane" mapmanBin="9.6">
           <ns0:locus>AT3G54110</ns0:locus>
@@ -157,7 +157,7 @@
     </glyph>
     <glyph id="COMPLEX_V_F1F0" class="complex" compartmentRef="comp_mitochondrial_inner_membrane">
       <label text="ATP Synthase (Complex V)" />
-      <bbox x="549.53" y="572.59" w="205.84" h="67.65" />
+      <bbox x="549.52" y="572.59" w="205.84" h="67.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="COMPLEX_V_F1F0" compartment="mitochondrial_inner_membrane" mapmanBin="9.10">
           <ns0:locus>AT2G07698</ns0:locus>
@@ -167,8 +167,8 @@
       </extension>
     </glyph>
     <arc id="arc_0" class="consumption" source="TCA_SUBSTRATE_CORE" target="TCA_DEHYDROGENASES">
-      <start x="287.62" y="135.82" />
-      <end x="319.62" y="135.82" />
+      <start x="287.63" y="135.82" />
+      <end x="319.63" y="135.82" />
     </arc>
     <arc id="arc_1" class="consumption" source="TCA_DEHYDROGENASES" target="MALATE_FUMARATE_POOL">
       <start x="520.22" y="135.82" />
@@ -179,7 +179,7 @@
       <end x="210.48" y="253.65" />
     </arc>
     <arc id="arc_3" class="consumption" source="MALATE_FUMARATE_POOL" target="COMPLEX_II_SDH">
-      <start x="642.71" y="169.65" />
+      <start x="642.70" y="169.65" />
       <end x="629.43" y="253.65" />
     </arc>
     <arc id="arc_4" class="consumption" source="COMPLEX_I_NADH" target="UBIQUINONE_POOL">
@@ -188,18 +188,18 @@
     </arc>
     <arc id="arc_5" class="consumption" source="COMPLEX_II_SDH" target="UBIQUINONE_POOL">
       <start x="555.47" y="321.30" />
-      <end x="448.33" y="370.30" />
+      <end x="448.32" y="370.30" />
     </arc>
     <arc id="arc_6" class="consumption" source="ROTENONE_INSENSITIVE_NDH" target="UBIQUINONE_POOL">
-      <start x="387.02" y="319.30" />
-      <end x="394.90" y="370.30" />
+      <start x="387.01" y="319.30" />
+      <end x="394.89" y="370.30" />
     </arc>
     <arc id="arc_7" class="consumption" source="UBIQUINONE_POOL" target="AOX_ALTERNATIVE_OXIDASE">
-      <start x="300.96" y="393.12" />
-      <end x="268.96" y="393.12" />
+      <start x="300.95" y="393.12" />
+      <end x="268.95" y="393.12" />
     </arc>
     <arc id="arc_8" class="consumption" source="UBIQUINONE_POOL" target="COMPLEX_III_BC1">
-      <start x="352.13" y="415.94" />
+      <start x="352.12" y="415.94" />
       <end x="252.73" y="464.94" />
     </arc>
     <arc id="arc_9" class="consumption" source="COMPLEX_III_BC1" target="CYTOCHROME_C_SOLUBLE">
@@ -215,8 +215,8 @@
       <end x="632.96" y="572.59" />
     </arc>
     <arc id="arc_12" class="consumption" source="COMPLEX_V_F1F0" target="ADENINE_NUCLEOTIDE_TR">
-      <start x="549.53" y="606.42" />
-      <end x="517.53" y="606.42" />
+      <start x="549.52" y="606.42" />
+      <end x="517.52" y="606.42" />
     </arc>
   </map>
 </sbgn>

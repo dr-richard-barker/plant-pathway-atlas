@@ -189,11 +189,11 @@
       "from": "NITRATE_TRANSPORTERS",
       "to": "NITRATE_REDUCTASE_NIA",
       "start": [
-        251.12750000000003,
+        250.92875000000004,
         135.824
       ],
       "end": [
-        283.12750000000005,
+        282.92875000000004,
         135.824
       ],
       "class": "flux",
@@ -203,11 +203,11 @@
       "from": "NITRATE_REDUCTASE_NIA",
       "to": "NITRITE_REDUCTASE_NIR",
       "start": [
-        329.5271801342584,
+        329.3459721583866,
         167.648
       ],
       "end": [
-        170.46559054850712,
+        170.34928096191516,
         264.64799999999997
       ],
       "class": "flux",
@@ -217,11 +217,11 @@
       "from": "NITRITE_REDUCTASE_NIR",
       "to": "GS_GLUTAMINE_SYNTH",
       "start": [
-        224.7760625,
+        224.67631250000002,
         287.472
       ],
       "end": [
-        256.77606249999997,
+        256.6763125,
         287.472
       ],
       "class": "flux",
@@ -231,11 +231,11 @@
       "from": "GS_GLUTAMINE_SYNTH",
       "to": "GOGAT_GLUTAMATE_SYNTH",
       "start": [
-        467.14043749999996,
+        467.04303125,
         287.472
       ],
       "end": [
-        499.14043749999996,
+        499.04303125,
         287.472
       ],
       "class": "flux",
@@ -245,11 +245,11 @@
       "from": "GOGAT_GLUTAMATE_SYNTH",
       "to": "GS_GLUTAMINE_SYNTH",
       "start": [
-        499.14043749999996,
+        499.04303125,
         287.472
       ],
       "end": [
-        467.14043749999996,
+        467.04303125,
         287.472
       ],
       "class": "flux",
@@ -259,11 +259,11 @@
       "from": "GOGAT_GLUTAMATE_SYNTH",
       "to": "AMINO_ACID_EXPORT",
       "start": [
-        617.4309375,
+        617.33203125,
         253.648
       ],
       "end": [
-        624.6600000000001,
+        624.4555078125001,
         169.648
       ],
       "class": "flux",
@@ -273,11 +273,11 @@
       "from": "SULFATE_TRANSPORTERS",
       "to": "ATP_SULFURYLASE_APS",
       "start": [
-        291.882875,
+        291.7847421875,
         393.12
       ],
       "end": [
-        323.882875,
+        323.7847421875,
         393.12
       ],
       "class": "flux",
@@ -287,11 +287,11 @@
       "from": "ATP_SULFURYLASE_APS",
       "to": "APS_REDUCTASE_APR",
       "start": [
-        503.768375,
+        503.6708046875,
         393.12
       ],
       "end": [
-        535.768375,
+        535.6708046875,
         393.12
       ],
       "class": "flux",
@@ -301,11 +301,11 @@
       "from": "APS_REDUCTASE_APR",
       "to": "SULFITE_REDUCTASE_SIR",
       "start": [
-        621.279,
+        621.18178125,
         424.944
       ],
       "end": [
-        633.41625,
+        633.3229687500001,
         475.944
       ],
       "class": "flux",
@@ -315,11 +315,11 @@
       "from": "SULFITE_REDUCTASE_SIR",
       "to": "OASTL_CYSTEINE_SYNTH",
       "start": [
-        542.2984375,
+        541.9847265625001,
         498.76800000000003
       ],
       "end": [
-        510.2984375,
+        509.98472656250004,
         498.76800000000003
       ],
       "class": "flux",
@@ -329,11 +329,11 @@
       "from": "OASTL_CYSTEINE_SYNTH",
       "to": "CGS_METHIONINE_SYNTH",
       "start": [
-        313.7246875,
+        313.39832031250006,
         498.76800000000003
       ],
       "end": [
-        281.7246875,
+        281.3983203125,
         498.76800000000003
       ],
       "class": "flux",

@@ -35,6 +35,7 @@
   <nav class="cose-tab-bar" aria-label="Atlas Navigation">
     <a href="index.html" class="btn">Atlas Maps</a>
     <a href="explore.html" class="btn active">Explore Your Data</a>
+    <a href="osdr.html" class="btn">NASA OSDR Studies</a>
     <a href="spatial.html" class="btn">ggPlant Spatial Anatomy</a>
     <span class="tab-label">Data & Specs:</span>
     <a href="catalog.html" class="btn">Catalog Manifest</a>
@@ -127,6 +128,18 @@
   <!-- Notification & status report -->
   <div id="report-box"></div>
 
+  <!-- Illustration Toggle & Export Controls -->
+  <div class="ppa-export-bar">
+    <button id="btn-explore-illust-toggle" class="ppa-illust-toggle is-on" type="button" aria-pressed="true" title="Toggle subcellular vector illustrations on/off">
+      <span class="ppa-illust-dot"></span>
+      <span class="illust-label">Illustrations: On</span>
+    </button>
+    <div class="ppa-export-group">
+      <button id="btn-explore-export-svg" class="btn" type="button">Export SVG</button>
+      <button id="btn-explore-export-png" class="btn" type="button">Export PNG (2x)</button>
+    </div>
+  </div>
+
   <!-- SVG Map Viewport -->
   <div class="svg-viewport" id="svg-viewport">
     <div style="text-align:center; padding:40px; color:var(--ppa-soft);">Loading map vector...</div>
@@ -151,6 +164,13 @@
 
 <script type="module">
   import { parseTable, projectDataToSvg } from './assets/ppa-explore.js';
+  import {
+    getIllustrationState,
+    setIllustrationState,
+    applyIllustrationStateToSvg,
+    exportSvgFile,
+    exportPngFile,
+  } from './assets/ppa-export.js';
 
   const $ = (id) => document.getElementById(id);
   const dropzone = $('dropzone');
@@ -162,6 +182,44 @@
   const btnProject = $('btn-project');
   const reportBox = $('report-box');
   const svgViewport = $('svg-viewport');
+  const btnExploreIllust = $('btn-explore-illust-toggle');
+  const btnExploreExportSvg = $('btn-explore-export-svg');
+  const btnExploreExportPng = $('btn-explore-export-png');
+
+  let illustState = getIllustrationState();
+
+  function syncExploreIllust() {
+    const isOn = illustState === 'on';
+    if (btnExploreIllust) {
+      btnExploreIllust.classList.toggle('is-on', isOn);
+      btnExploreIllust.setAttribute('aria-pressed', String(isOn));
+      const lbl = btnExploreIllust.querySelector('.illust-label');
+      if (lbl) lbl.textContent = isOn ? 'Illustrations: On' : 'Illustrations: Off';
+    }
+    const svgElem = svgViewport.querySelector('svg');
+    if (svgElem) applyIllustrationStateToSvg(svgElem, illustState);
+  }
+
+  if (btnExploreIllust) {
+    btnExploreIllust.addEventListener('click', () => {
+      illustState = setIllustrationState(illustState === 'on' ? 'off' : 'on');
+      syncExploreIllust();
+    });
+  }
+  syncExploreIllust();
+
+  if (btnExploreExportSvg) {
+    btnExploreExportSvg.addEventListener('click', () => {
+      const svgElem = svgViewport.querySelector('svg');
+      if (svgElem) exportSvgFile(svgElem, mapSelect.value, illustState === 'on');
+    });
+  }
+  if (btnExploreExportPng) {
+    btnExploreExportPng.addEventListener('click', () => {
+      const svgElem = svgViewport.querySelector('svg');
+      if (svgElem) exportPngFile(svgElem, mapSelect.value, illustState === 'on', 2);
+    });
+  }
 
   let currentParsedTable = null;
   let cachedOrthologs = null;
@@ -197,6 +255,7 @@
     try {
       const svgText = await loadMapSvg(mapId);
       svgViewport.innerHTML = svgText;
+      syncExploreIllust();
       if (currentParsedTable) {
         applyProjection();
       }

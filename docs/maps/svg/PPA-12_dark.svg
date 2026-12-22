@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1078 680" width="1078" height="680" data-theme="dark" data-map-id="PPA-12"><defs><style>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1240 680" width="1240" height="680" data-theme="dark" data-map-id="PPA-12" data-base-width="1078" data-illustrations="on"><defs><style>
 :root {
   --ppa-bg: #ffffff;
   --ppa-ink: #0f172a;
@@ -12,6 +12,21 @@
   --ppa-accent: #0284c7;
   --ppa-up: #D55E00;
   --ppa-down: #0072B2;
+  --ppa-illust-panel-fill: rgba(15, 23, 42, 0.025);
+  --ppa-illust-panel-stroke: rgba(15, 23, 42, 0.18);
+  --ppa-illust-stroke: #334155;
+  --ppa-illust-membrane: #cbd5e1;
+  --ppa-illust-protein: #e2e8f0;
+  --ppa-illust-accent: #0284c7;
+  --ppa-illust-green: #059669;
+  --ppa-illust-chloroplast: rgba(5, 150, 105, 0.14);
+  --ppa-illust-amber: #b45309;
+  --ppa-illust-mito: rgba(217, 119, 6, 0.14);
+  --ppa-illust-mito-inner: rgba(255, 255, 255, 0.55);
+  --ppa-illust-purple: #7e22ce;
+  --ppa-illust-purple-fill: rgba(126, 34, 206, 0.12);
+  --ppa-illust-blue: #1d4ed8;
+  --ppa-illust-blue-fill: rgba(29, 78, 216, 0.12);
 }
 :root[data-theme="dark"] {
   --ppa-bg: #0b0f17;
@@ -26,6 +41,21 @@
   --ppa-accent: #38bdf8;
   --ppa-up: #ea580c;
   --ppa-down: #38bdf8;
+  --ppa-illust-panel-fill: rgba(255, 255, 255, 0.03);
+  --ppa-illust-panel-stroke: rgba(255, 255, 255, 0.2);
+  --ppa-illust-stroke: #94a3b8;
+  --ppa-illust-membrane: #475569;
+  --ppa-illust-protein: #1e293b;
+  --ppa-illust-accent: #38bdf8;
+  --ppa-illust-green: #34d399;
+  --ppa-illust-chloroplast: rgba(52, 211, 153, 0.15);
+  --ppa-illust-amber: #fbbf24;
+  --ppa-illust-mito: rgba(251, 191, 36, 0.14);
+  --ppa-illust-mito-inner: rgba(15, 23, 42, 0.55);
+  --ppa-illust-purple: #c084fc;
+  --ppa-illust-purple-fill: rgba(192, 132, 252, 0.14);
+  --ppa-illust-blue: #60a5fa;
+  --ppa-illust-blue-fill: rgba(96, 165, 250, 0.15);
 }
 
 .ppa-canvas { fill: var(--ppa-bg, #ffffff); }
@@ -83,11 +113,38 @@ text { font-family: 'DejaVu Sans', 'Helvetica Neue', Helvetica, Arial, sans-seri
   stroke-dasharray: 3 2;
   stroke: var(--ppa-hairline);
 }
+.ppa-illustration-layer {
+  pointer-events: none;
+}
+.ppa-illust-caption {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  fill: var(--ppa-ink-soft);
+  text-anchor: middle;
+}
+.ppa-illust-micro {
+  font-size: 8px;
+  font-weight: 600;
+  fill: var(--ppa-ink-soft);
+  text-anchor: middle;
+}
+svg[data-illustrations="off"] .ppa-illustration-layer,
+svg.ppa-no-illustrations .ppa-illustration-layer {
+  display: none;
+}
 </style>
 <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="var(--ppa-edge)" /></marker>
 <marker id="inhibit" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><line x1="5" y1="1" x2="5" y2="9" stroke="var(--ppa-edge)" stroke-width="2" /></marker>
 </defs>
-<rect class="ppa-canvas" width="1078" height="680" />
+<rect class="ppa-canvas" width="1240" height="680" />
+<g id="ppa-illustrations" class="ppa-illustration-layer" aria-hidden="true">
+<line x1="1030.3" y1="180.6" x2="1044.3" y2="180.6" stroke="var(--ppa-illust-panel-stroke)" stroke-width="1.2" stroke-dasharray="2 2" />
+<g class="ppa-illust-card"><rect x="1046.3" y="62.0" width="176.0" height="237.3" rx="10" fill="var(--ppa-illust-panel-fill)" stroke="var(--ppa-illust-panel-stroke)" stroke-width="1" stroke-dasharray="3 3" /><text class="ppa-illust-caption" x="1134.3" y="291.3">Plasma Membrane Surface</text></g><g class="ppa-illust-bilayer"><circle cx="1084.1" cy="168.6" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1082.9 171.4 Q 1082.1 174.1 1083.1 176.1 M 1085.3 171.4 Q 1086.1 174.1 1085.1 176.1" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1084.1" cy="184.6" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1082.9 181.9 Q 1082.1 179.1 1083.1 177.1 M 1085.3 181.9 Q 1086.1 179.1 1085.1 177.1" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1091.8" cy="168.6" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1090.6 171.4 Q 1089.8 174.1 1090.8 176.1 M 1093.0 171.4 Q 1093.8 174.1 1092.8 176.1" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1091.8" cy="184.6" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1090.6 181.9 Q 1089.8 179.1 1090.8 177.1 M 1093.0 181.9 Q 1093.8 179.1 1092.8 177.1" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1099.6" cy="168.6" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1098.4 171.4 Q 1097.6 174.1 1098.6 176.1 M 1100.8 171.4 Q 1101.6 174.1 1100.6 176.1" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1099.6" cy="184.6" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1098.4 181.9 Q 1097.6 179.1 1098.6 177.1 M 1100.8 181.9 Q 1101.6 179.1 1100.6 177.1" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1107.3" cy="168.6" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1106.1 171.4 Q 1105.3 174.1 1106.3 176.1 M 1108.5 171.4 Q 1109.3 174.1 1108.3 176.1" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1107.3" cy="184.6" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1106.1 181.9 Q 1105.3 179.1 1106.3 177.1 M 1108.5 181.9 Q 1109.3 179.1 1108.3 177.1" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1115.0" cy="168.6" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1113.8 171.4 Q 1113.0 174.1 1114.0 176.1 M 1116.2 171.4 Q 1117.0 174.1 1116.0 176.1" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1115.0" cy="184.6" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1113.8 181.9 Q 1113.0 179.1 1114.0 177.1 M 1116.2 181.9 Q 1117.0 179.1 1116.0 177.1" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1153.6" cy="168.6" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1152.4 171.4 Q 1151.6 174.1 1152.6 176.1 M 1154.8 171.4 Q 1155.6 174.1 1154.6 176.1" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1153.6" cy="184.6" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1152.4 181.9 Q 1151.6 179.1 1152.6 177.1 M 1154.8 181.9 Q 1155.6 179.1 1154.6 177.1" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1161.3" cy="168.6" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1160.1 171.4 Q 1159.3 174.1 1160.3 176.1 M 1162.5 171.4 Q 1163.3 174.1 1162.3 176.1" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1161.3" cy="184.6" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1160.1 181.9 Q 1159.3 179.1 1160.3 177.1 M 1162.5 181.9 Q 1163.3 179.1 1162.3 177.1" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1169.0" cy="168.6" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1167.8 171.4 Q 1167.0 174.1 1168.0 176.1 M 1170.2 171.4 Q 1171.0 174.1 1170.0 176.1" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1169.0" cy="184.6" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1167.8 181.9 Q 1167.0 179.1 1168.0 177.1 M 1170.2 181.9 Q 1171.0 179.1 1170.0 177.1" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1176.7" cy="168.6" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1175.5 171.4 Q 1174.7 174.1 1175.7 176.1 M 1177.9 171.4 Q 1178.7 174.1 1177.7 176.1" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1176.7" cy="184.6" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1175.5 181.9 Q 1174.7 179.1 1175.7 177.1 M 1177.9 181.9 Q 1178.7 179.1 1177.7 177.1" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1184.4" cy="168.6" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1183.2 171.4 Q 1182.4 174.1 1183.4 176.1 M 1185.6 171.4 Q 1186.4 174.1 1185.4 176.1" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1184.4" cy="184.6" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1183.2 181.9 Q 1182.4 179.1 1183.4 177.1 M 1185.6 181.9 Q 1186.4 179.1 1185.4 177.1" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /></g><g class="ppa-illust-protein"><path d="M 1120.3 162.6 C 1118.3 174.6, 1118.3 190.6, 1122.3 200.6 L 1130.3 200.6 L 1130.3 162.6 Z" fill="var(--ppa-illust-protein)" stroke="var(--ppa-illust-stroke)" stroke-width="1.1" /><path d="M 1148.3 162.6 C 1150.3 174.6, 1150.3 190.6, 1146.3 200.6 L 1138.3 200.6 L 1138.3 162.6 Z" fill="var(--ppa-illust-protein)" stroke="var(--ppa-illust-stroke)" stroke-width="1.1" /><path d="M 1134.3 156.6 L 1134.3 206.6" stroke="var(--ppa-illust-accent)" stroke-width="1.5" stroke-dasharray="2 2" /></g><text class="ppa-illust-micro" x="1134.3" y="215.6">H+-ATPase / SWEET</text>
+<line x1="909.0" y1="435.9" x2="1044.3" y2="435.9" stroke="var(--ppa-illust-panel-stroke)" stroke-width="1.2" stroke-dasharray="2 2" />
+<g class="ppa-illust-card"><rect x="1046.3" y="317.3" width="176.0" height="237.3" rx="10" fill="var(--ppa-illust-panel-fill)" stroke="var(--ppa-illust-panel-stroke)" stroke-width="1" stroke-dasharray="3 3" /><text class="ppa-illust-caption" x="1134.3" y="546.6">Tonoplast &amp; Vacuole</text></g><g class="ppa-illust-organelle"><path d="M 1099.3 390.9 C 1177.3 386.9, 1181.3 436.9, 1167.3 436.9 C 1091.3 440.9, 1087.3 396.9, 1099.3 390.9 Z" fill="var(--ppa-illust-blue-fill)" stroke="var(--ppa-illust-blue)" stroke-width="1.5" /><circle cx="1118.3" cy="409.9" r="2.2" fill="var(--ppa-illust-blue)" opacity="0.55" /><circle cx="1148.3" cy="419.9" r="2.5" fill="var(--ppa-illust-blue)" opacity="0.45" /><circle cx="1136.3" cy="405.9" r="1.8" fill="var(--ppa-illust-blue)" opacity="0.5" /></g><g class="ppa-illust-bilayer"><circle cx="1084.1" cy="467.9" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1082.9 470.7 Q 1082.1 473.4 1083.1 475.4 M 1085.3 470.7 Q 1086.1 473.4 1085.1 475.4" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1084.1" cy="483.9" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1082.9 481.2 Q 1082.1 478.4 1083.1 476.4 M 1085.3 481.2 Q 1086.1 478.4 1085.1 476.4" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1091.8" cy="467.9" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1090.6 470.7 Q 1089.8 473.4 1090.8 475.4 M 1093.0 470.7 Q 1093.8 473.4 1092.8 475.4" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1091.8" cy="483.9" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1090.6 481.2 Q 1089.8 478.4 1090.8 476.4 M 1093.0 481.2 Q 1093.8 478.4 1092.8 476.4" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1099.6" cy="467.9" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1098.4 470.7 Q 1097.6 473.4 1098.6 475.4 M 1100.8 470.7 Q 1101.6 473.4 1100.6 475.4" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1099.6" cy="483.9" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1098.4 481.2 Q 1097.6 478.4 1098.6 476.4 M 1100.8 481.2 Q 1101.6 478.4 1100.6 476.4" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1107.3" cy="467.9" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1106.1 470.7 Q 1105.3 473.4 1106.3 475.4 M 1108.5 470.7 Q 1109.3 473.4 1108.3 475.4" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1107.3" cy="483.9" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1106.1 481.2 Q 1105.3 478.4 1106.3 476.4 M 1108.5 481.2 Q 1109.3 478.4 1108.3 476.4" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1115.0" cy="467.9" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1113.8 470.7 Q 1113.0 473.4 1114.0 475.4 M 1116.2 470.7 Q 1117.0 473.4 1116.0 475.4" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1115.0" cy="483.9" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1113.8 481.2 Q 1113.0 478.4 1114.0 476.4 M 1116.2 481.2 Q 1117.0 478.4 1116.0 476.4" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1153.6" cy="467.9" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1152.4 470.7 Q 1151.6 473.4 1152.6 475.4 M 1154.8 470.7 Q 1155.6 473.4 1154.6 475.4" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1153.6" cy="483.9" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1152.4 481.2 Q 1151.6 478.4 1152.6 476.4 M 1154.8 481.2 Q 1155.6 478.4 1154.6 476.4" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1161.3" cy="467.9" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1160.1 470.7 Q 1159.3 473.4 1160.3 475.4 M 1162.5 470.7 Q 1163.3 473.4 1162.3 475.4" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1161.3" cy="483.9" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1160.1 481.2 Q 1159.3 478.4 1160.3 476.4 M 1162.5 481.2 Q 1163.3 478.4 1162.3 476.4" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1169.0" cy="467.9" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1167.8 470.7 Q 1167.0 473.4 1168.0 475.4 M 1170.2 470.7 Q 1171.0 473.4 1170.0 475.4" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1169.0" cy="483.9" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1167.8 481.2 Q 1167.0 478.4 1168.0 476.4 M 1170.2 481.2 Q 1171.0 478.4 1170.0 476.4" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1176.7" cy="467.9" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1175.5 470.7 Q 1174.7 473.4 1175.7 475.4 M 1177.9 470.7 Q 1178.7 473.4 1177.7 475.4" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1176.7" cy="483.9" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1175.5 481.2 Q 1174.7 478.4 1175.7 476.4 M 1177.9 481.2 Q 1178.7 478.4 1177.7 476.4" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1184.4" cy="467.9" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1183.2 470.7 Q 1182.4 473.4 1183.4 475.4 M 1185.6 470.7 Q 1186.4 473.4 1185.4 475.4" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /><circle cx="1184.4" cy="483.9" r="2.8" fill="var(--ppa-illust-membrane)" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" /><path d="M 1183.2 481.2 Q 1182.4 478.4 1183.4 476.4 M 1185.6 481.2 Q 1186.4 478.4 1185.4 476.4" stroke="var(--ppa-illust-stroke)" stroke-width="0.7" fill="none" opacity="0.65" /></g><g class="ppa-illust-protein"><path d="M 1120.3 461.9 C 1118.3 473.9, 1118.3 489.9, 1122.3 499.9 L 1130.3 499.9 L 1130.3 461.9 Z" fill="var(--ppa-illust-protein)" stroke="var(--ppa-illust-stroke)" stroke-width="1.1" /><path d="M 1148.3 461.9 C 1150.3 473.9, 1150.3 489.9, 1146.3 499.9 L 1138.3 499.9 L 1138.3 461.9 Z" fill="var(--ppa-illust-protein)" stroke="var(--ppa-illust-stroke)" stroke-width="1.1" /><path d="M 1134.3 455.9 L 1134.3 505.9" stroke="var(--ppa-illust-accent)" stroke-width="1.5" stroke-dasharray="2 2" /></g><text class="ppa-illust-micro" x="1134.3" y="514.9">V-ATPase</text>
+</g>
 <text class="ppa-title" x="40.0" y="36.0">Plant Transportome &amp; Solute Allocation</text>
 <text class="ppa-subtitle" x="40.0" y="56.0">Membrane aquaporins, potassium channels, proton energization, and vacuolar compartmentalization</text>
 <rect class="ppa-compartment-band" x="14.0" y="62.0" width="1014.3" height="237.3" />
@@ -114,7 +171,7 @@ text { font-family: 'DejaVu Sans', 'Helvetica Neue', Helvetica, Arial, sans-seri
 <g class="ppa-subunit" data-locus="AT4G30190"><rect x="252.5" y="149.6" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="270.5" y="160.1">AHA2</text></g>
 </g>
 <g class="ppa-node complex " id="node-INWARD_K_CHANNELS" data-node-id="INWARD_K_CHANNELS" data-loci="AT5G46240,AT2G26650" data-bin="34.2.1">
-<rect x="385.6" y="102.0" width="241.8" height="67.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<rect x="385.6" y="102.0" width="241.9" height="67.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
 <text class="ppa-label" x="506.5" y="120.0">Inward-Rectifying K+ (KAT/AKT)</text>
 <text class="ppa-sub" x="506.5" y="135.4">BIN 34.2.1 KAT1 &amp; AKT1 Uptake</text>
 <g class="ppa-subunit" data-locus="AT5G46240"><rect x="468.5" y="149.6" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="486.5" y="160.1">KAT1</text></g>
@@ -150,14 +207,14 @@ text { font-family: 'DejaVu Sans', 'Helvetica Neue', Helvetica, Arial, sans-seri
 <text class="ppa-sub" x="893.3" y="252.0">BIN 34.4.1 Guard Cell Turgor Collapse</text>
 </g>
 <g class="ppa-node complex " id="node-VACUOLAR_V_ATPASE" data-node-id="VACUOLAR_V_ATPASE" data-loci="AT1G78900,AT4G34720" data-bin="34.3.2">
-<rect x="161.3" y="357.3" width="221.8" height="67.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<rect x="161.3" y="357.3" width="221.7" height="67.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
 <text class="ppa-label" x="272.2" y="375.3">Vacuolar V-ATPase Complex</text>
 <text class="ppa-sub" x="272.2" y="390.7">BIN 34.3.2 VHA-A / VHA-c Tonoplast Core</text>
 <g class="ppa-subunit" data-locus="AT1G78900"><rect x="227.7" y="404.9" width="42.5" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="248.9" y="415.4">VHA-A</text></g>
 <g class="ppa-subunit" data-locus="AT4G34720"><rect x="274.2" y="404.9" width="42.5" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="295.4" y="415.4">VHA-c</text></g>
 </g>
 <g class="ppa-node simple " id="node-TONOPLAST_PYROPHOSPHATASE" data-node-id="TONOPLAST_PYROPHOSPHATASE" data-loci="AT1G15690" data-bin="34.3.3">
-<rect x="415.0" y="368.3" width="217.0" height="45.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<rect x="415.0" y="368.3" width="216.9" height="45.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
 <text class="ppa-label" x="523.5" y="386.3">H+-PPase (AVP1)</text>
 <text class="ppa-sub" x="523.5" y="401.7">BIN 34.3.3 Pyrophosphate Proton Motor</text>
 </g>

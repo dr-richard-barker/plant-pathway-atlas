@@ -200,11 +200,11 @@
       "from": "SWEET_EFFLUX_UNIPORTERS",
       "to": "SUC2_PROTON_SYMPORTER",
       "start": [
-        214.21212500000001,
+        214.5490625,
         135.824
       ],
       "end": [
-        246.21212500000001,
+        246.5490625,
         135.824
       ],
       "class": "flux",
@@ -214,11 +214,11 @@
       "from": "AHA3_PHLOEM_PROTON_PUMP",
       "to": "SUC2_PROTON_SYMPORTER",
       "start": [
-        506.9211250000001,
+        507.2550625,
         135.824
       ],
       "end": [
-        474.9211250000001,
+        475.2550625,
         135.824
       ],
       "class": "flux",
@@ -228,11 +228,11 @@
       "from": "POLYMER_TRAPPING_GOLS",
       "to": "PHLOEM_SAP_TRANSLOCATION",
       "start": [
-        834.2562762186116,
+        835.0479451855614,
         169.648
       ],
       "end": [
-        773.7455993550855,
+        774.173231931018,
         264.64799999999997
       ],
       "class": "flux",
@@ -242,11 +242,11 @@
       "from": "SUC2_PROTON_SYMPORTER",
       "to": "CALS7_SIEVE_PLATE_CALLOSE",
       "start": [
-        345.49287866638537,
+        345.829349722301,
         158.648
       ],
       "end": [
-        275.4868713336147,
+        275.82814246519905,
         264.64799999999997
       ],
       "class": "flux",
@@ -256,11 +256,11 @@
       "from": "CALS7_SIEVE_PLATE_CALLOSE",
       "to": "SEOR_PROTECTIVE_FILAMENTS",
       "start": [
-        364.19,
+        364.53253906250006,
         287.472
       ],
       "end": [
-        396.19,
+        396.53253906250006,
         287.472
       ],
       "class": "flux",
@@ -270,11 +270,11 @@
       "from": "SEOR_PROTECTIVE_FILAMENTS",
       "to": "PHLOEM_SAP_TRANSLOCATION",
       "start": [
-        624.779,
+        625.1183515625,
         287.472
       ],
       "end": [
-        656.779,
+        657.1183515625,
         287.472
       ],
       "class": "flux",
@@ -284,11 +284,11 @@
       "from": "PHLOEM_SAP_TRANSLOCATION",
       "to": "CWINV_CELL_WALL_INVERTASE",
       "start": [
-        702.3282740096761,
+        702.6685995941309,
         310.296
       ],
       "end": [
-        465.5796664439218,
+        465.9206318109832,
         405.296
       ],
       "class": "flux",
@@ -298,11 +298,11 @@
       "from": "PHLOEM_SAP_TRANSLOCATION",
       "to": "SUS_SUCROSE_SYNTHASE",
       "start": [
-        768.1010501911152,
+        768.4413167940351,
         310.296
       ],
       "end": [
-        862.6480842243132,
+        862.9893579048836,
         552.944
       ],
       "class": "flux",
@@ -312,11 +312,11 @@
       "from": "CWINV_CELL_WALL_INVERTASE",
       "to": "STP_HEXOSE_TRANSPORTERS",
       "start": [
-        496.85075000000006,
+        497.1887656250001,
         437.12
       ],
       "end": [
-        528.8507500000001,
+        529.1887656250001,
         437.12
       ],
       "class": "flux",
@@ -326,11 +326,11 @@
       "from": "AHA2_SINK_PROTON_PUMP",
       "to": "STP_HEXOSE_TRANSPORTERS",
       "start": [
-        220.2406209237677,
+        220.58168946043378,
         563.944
       ],
       "end": [
-        531.4604000053458,
+        531.7994450435355,
         468.944
       ],
       "class": "flux",
@@ -340,11 +340,11 @@
       "from": "STP_HEXOSE_TRANSPORTERS",
       "to": "SINK_GLYCOLYSIS_ENTRY",
       "start": [
-        635.7157500000001,
+        636.0541171875001,
         468.944
       ],
       "end": [
-        629.3966250000001,
+        629.73853125,
         552.944
       ],
       "class": "flux",
@@ -354,11 +354,11 @@
       "from": "SUS_SUCROSE_SYNTHASE",
       "to": "SINK_GLYCOLYSIS_ENTRY",
       "start": [
-        773.3822500000001,
+        773.7249765625,
         586.7679999999999
       ],
       "end": [
-        741.3822500000001,
+        741.7249765625,
         586.7679999999999
       ],
       "class": "flux",
@@ -368,11 +368,11 @@
       "from": "SINK_GLYCOLYSIS_ENTRY",
       "to": "ROOT_MITOCHONDRIAL_RESP",
       "start": [
-        517.4110000000001,
+        517.7520859375,
         586.7679999999999
       ],
       "end": [
-        485.41100000000006,
+        485.75208593750006,
         586.7679999999999
       ],
       "class": "flux",

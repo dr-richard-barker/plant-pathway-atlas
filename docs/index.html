@@ -143,11 +143,15 @@
     justify-content: center;
     align-items: center;
     min-height: 380px;
+    overflow: hidden;
   }
-  .modal-svg-wrap svg {
+  .modal-svg-wrap svg,
+  .modal-svg-wrap object {
     max-width: 100%;
+    width: 100%;
     height: auto;
-    max-height: 480px;
+    max-height: 460px;
+    display: block;
   }
   .download-hub {
     display: flex;
@@ -194,6 +198,7 @@
   <nav class="cose-tab-bar" aria-label="Atlas Navigation">
     <a href="index.html" class="btn active">Atlas Maps</a>
     <a href="explore.html" class="btn">Explore Your Data</a>
+    <a href="osdr.html" class="btn">NASA OSDR Studies</a>
     <a href="spatial.html" class="btn">ggPlant Spatial Anatomy</a>
     <span class="tab-label">Data & Specs:</span>
     <a href="catalog.html" class="btn">Catalog Manifest</a>
@@ -225,6 +230,10 @@
       <input type="text" id="map-search" placeholder="Search by pathway title, gene symbol (e.g. RBOHD, AOX1A, RBCS), AGI locus, or BIN..." autocomplete="off">
     </div>
     <div class="counter-badge" id="results-count">Showing 16 of 16 pathways</div>
+    <button id="btn-gallery-illust-toggle" class="ppa-illust-toggle is-on" type="button" aria-pressed="true" title="Toggle subcellular vector illustrations on/off">
+      <span class="ppa-illust-dot"></span>
+      <span class="illust-label">Illustrations: On</span>
+    </button>
   </div>
 
   <!-- Biological Category Filters -->
@@ -305,7 +314,13 @@
         <h2 style="margin:0 0 6px;" id="modal-title">Pathway Title</h2>
         <div style="color:var(--ppa-soft); font-size:0.92rem;" id="modal-subtitle"></div>
       </div>
-      <button class="modal-close-btn" id="modal-close-btn" aria-label="Close modal">✕</button>
+      <div style="display:flex; align-items:center; gap:10px;">
+        <button id="btn-modal-illust-toggle" class="ppa-illust-toggle is-on" type="button" aria-pressed="true" title="Toggle subcellular vector illustrations on/off">
+          <span class="ppa-illust-dot"></span>
+          <span class="illust-label">Illustrations: On</span>
+        </button>
+        <button class="modal-close-btn" id="modal-close-btn" aria-label="Close modal">✕</button>
+      </div>
     </div>
 
     <!-- Interactive SVG Container -->
@@ -315,10 +330,11 @@
 
     <!-- Download Hub -->
     <div>
-      <h4 style="margin:0 0 10px;">Export & Download Standards:</h4>
+      <h4 style="margin:0 0 10px;">Export & Download Standards (Respects Illustration Toggle):</h4>
       <div class="download-hub">
-        <a id="btn-dl-svg-light" target="_blank" class="btn" download>Vector SVG (Light)</a>
-        <a id="btn-dl-svg-dark" target="_blank" class="btn" download>Vector SVG (Dark)</a>
+        <button id="btn-dl-svg-light" type="button" class="btn">Vector SVG (Light)</button>
+        <button id="btn-dl-svg-dark" type="button" class="btn">Vector SVG (Dark)</button>
+        <button id="btn-dl-png-light" type="button" class="btn">Export PNG (2x)</button>
         <a id="btn-dl-sbgn" target="_blank" class="btn" download>SBGN-ML (Process Description)</a>
         <a id="btn-dl-sidecar" target="_blank" class="btn" download>Locus Sidecar (JSON)</a>
         <a id="btn-project-cta" class="btn primary">Launch in Omics Explorer →</a>
@@ -333,7 +349,14 @@
   </div>
 </div>
 
-<script>
+<script type="module">
+  import {
+    getIllustrationState,
+    setIllustrationState,
+    applyIllustrationStateToSvg,
+    exportSvgFile,
+    exportPngFile,
+  } from './assets/ppa-export.js';
   // Biological Category Mappings
   const CATEGORY_MAP = {
     'PPA-01': 'primary',
@@ -394,9 +417,43 @@
   const modalLociTags = document.getElementById('modal-loci-tags');
   const btnDlLight = document.getElementById('btn-dl-svg-light');
   const btnDlDark = document.getElementById('btn-dl-svg-dark');
+  const btnDlPng = document.getElementById('btn-dl-png-light');
   const btnDlSbgn = document.getElementById('btn-dl-sbgn');
   const btnDlSidecar = document.getElementById('btn-dl-sidecar');
   const btnProjectCta = document.getElementById('btn-project-cta');
+  const btnGalleryIllust = document.getElementById('btn-gallery-illust-toggle');
+  const btnModalIllust = document.getElementById('btn-modal-illust-toggle');
+
+  let activeModalMap = null;
+  let illustState = getIllustrationState();
+
+  function syncIllustButtons() {
+    const isOn = illustState === 'on';
+    [btnGalleryIllust, btnModalIllust].forEach(btn => {
+      if (!btn) return;
+      btn.classList.toggle('is-on', isOn);
+      btn.setAttribute('aria-pressed', String(isOn));
+      const lbl = btn.querySelector('.illust-label');
+      if (lbl) lbl.textContent = isOn ? 'Illustrations: On' : 'Illustrations: Off';
+    });
+    document.querySelectorAll('.map-card-preview object, #modal-svg-wrap object').forEach(obj => {
+      try {
+        const doc = obj.contentDocument;
+        if (doc && doc.documentElement) {
+          applyIllustrationStateToSvg(doc.documentElement, illustState);
+        }
+      } catch (_) {}
+    });
+  }
+
+  function toggleIllustrations() {
+    illustState = setIllustrationState(illustState === 'on' ? 'off' : 'on');
+    syncIllustButtons();
+  }
+
+  if (btnGalleryIllust) btnGalleryIllust.addEventListener('click', toggleIllustrations);
+  if (btnModalIllust) btnModalIllust.addEventListener('click', toggleIllustrations);
+  syncIllustButtons();
 
   async function initCatalog() {
     try {
@@ -448,6 +505,16 @@
         </div>
       </div>
     `).join('');
+
+    mapGrid.querySelectorAll('object').forEach(obj => {
+      obj.addEventListener('load', () => {
+        try {
+          if (obj.contentDocument && obj.contentDocument.documentElement) {
+            applyIllustrationStateToSvg(obj.contentDocument.documentElement, illustState);
+          }
+        } catch (_) {}
+      });
+    });
   }
 
   function renderMatrix() {
@@ -474,18 +541,27 @@
     const m = manifestMaps.find(item => item.id === mapId);
     if (!m) return;
 
+    activeModalMap = m;
     modalId.textContent = m.id;
     modalTitle.textContent = m.title;
     modalSubtitle.textContent = m.subtitle;
     modalStats.textContent = `${m.total_nodes} Nodes · ${m.distinct_loci} Curated Arabidopsis Loci`;
 
-    btnDlLight.href = m.svg_light;
-    btnDlDark.href = m.svg_dark;
     btnDlSbgn.href = m.sbgn;
     btnDlSidecar.href = m.sidecar;
     btnProjectCta.href = `explore.html?map=${m.id}`;
 
     modalSvgWrap.innerHTML = `<object data="${m.svg_light}" type="image/svg+xml" style="width:100%; max-height:480px;"></object>`;
+    const modalObj = modalSvgWrap.querySelector('object');
+    if (modalObj) {
+      modalObj.addEventListener('load', () => {
+        try {
+          if (modalObj.contentDocument && modalObj.contentDocument.documentElement) {
+            applyIllustrationStateToSvg(modalObj.contentDocument.documentElement, illustState);
+          }
+        } catch (_) {}
+      });
+    }
 
     // Fetch sidecar for locus pills
     try {
@@ -505,6 +581,38 @@
     modal.classList.add('open');
     modal.setAttribute('aria-hidden', 'false');
   };
+
+  async function getModalSvgElement(variant = 'light') {
+    if (!activeModalMap) return null;
+    if (variant === 'light') {
+      const obj = modalSvgWrap.querySelector('object');
+      if (obj && obj.contentDocument && obj.contentDocument.documentElement) {
+        return obj.contentDocument.documentElement;
+      }
+    }
+    const url = variant === 'dark' ? activeModalMap.svg_dark : activeModalMap.svg_light;
+    const text = await fetch(url).then(r => r.text());
+    const doc = new DOMParser().parseFromString(text, 'image/svg+xml');
+    return doc.documentElement;
+  }
+
+  btnDlLight.addEventListener('click', async () => {
+    if (!activeModalMap) return;
+    const svgEl = await getModalSvgElement('light');
+    exportSvgFile(svgEl, activeModalMap.id, illustState === 'on');
+  });
+
+  btnDlDark.addEventListener('click', async () => {
+    if (!activeModalMap) return;
+    const svgEl = await getModalSvgElement('dark');
+    exportSvgFile(svgEl, `${activeModalMap.id}_dark`, illustState === 'on');
+  });
+
+  btnDlPng.addEventListener('click', async () => {
+    if (!activeModalMap) return;
+    const svgEl = await getModalSvgElement('light');
+    exportPngFile(svgEl, activeModalMap.id, illustState === 'on', 2);
+  });
 
   modalClose.addEventListener('click', () => {
     modal.classList.remove('open');

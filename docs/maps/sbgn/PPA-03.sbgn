@@ -4,15 +4,15 @@
     <bbox x="-18.00" y="0.00" w="920.00" h="691.95" />
     <glyph id="comp_chloroplast_stroma" class="compartment">
       <label text="Chloroplast Stroma" />
-      <bbox x="70.19" y="62.00" w="655.99" h="241.30" />
+      <bbox x="70.17" y="62.00" w="656.01" h="241.30" />
     </glyph>
     <glyph id="comp_peroxisome" class="compartment">
       <label text="Peroxisome" />
-      <bbox x="74.05" y="321.30" w="648.28" h="133.65" />
+      <bbox x="74.04" y="321.30" w="648.28" h="133.65" />
     </glyph>
     <glyph id="comp_mitochondrial_matrix" class="compartment">
       <label text="Mitochondrial Matrix" />
-      <bbox x="14.00" y="472.94" w="768.37" h="149.01" />
+      <bbox x="14.00" y="472.94" w="768.36" h="149.01" />
     </glyph>
     <glyph id="RUBISCO_CARBOXYLATION" class="complex" compartmentRef="comp_chloroplast_stroma">
       <label text="RuBisCO Complex" />
@@ -27,7 +27,7 @@
     </glyph>
     <glyph id="PGA_REDUCTION" class="complex" compartmentRef="comp_chloroplast_stroma">
       <label text="3-PGA Reduction" />
-      <bbox x="326.98" y="102.00" w="146.43" h="67.65" />
+      <bbox x="326.98" y="102.00" w="146.44" h="67.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="PGA_REDUCTION" compartment="chloroplast_stroma" mapmanBin="1.2.2">
           <ns0:locus>AT1G79550</ns0:locus>
@@ -38,7 +38,7 @@
     </glyph>
     <glyph id="TRIOSE_ISOMERIZATION" class="macromolecule" compartmentRef="comp_chloroplast_stroma">
       <label text="Triose-P Isomerase" />
-      <bbox x="505.42" y="113.00" w="155.53" h="45.65" />
+      <bbox x="505.41" y="113.00" w="155.53" h="45.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="TRIOSE_ISOMERIZATION" compartment="chloroplast_stroma" mapmanBin="1.2.3">
           <ns0:locus>AT3G55440</ns0:locus>
@@ -47,7 +47,7 @@
     </glyph>
     <glyph id="PRK_REGENERATION" class="macromolecule" compartmentRef="comp_chloroplast_stroma">
       <label text="Phosphoribulokinase" />
-      <bbox x="96.19" y="220.65" w="167.95" h="45.65" />
+      <bbox x="96.17" y="220.65" w="167.96" h="45.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="PRK_REGENERATION" compartment="chloroplast_stroma" mapmanBin="1.2.6">
           <ns0:locus>AT1G32060</ns0:locus>
@@ -56,7 +56,7 @@
     </glyph>
     <glyph id="TRANSKETOLASE_SBPASE" class="complex" compartmentRef="comp_chloroplast_stroma">
       <label text="Transketolase &amp; SBPase" />
-      <bbox x="296.14" y="209.65" w="189.66" h="67.65" />
+      <bbox x="296.13" y="209.65" w="189.67" h="67.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="TRANSKETOLASE_SBPASE" compartment="chloroplast_stroma" mapmanBin="1.2.5">
           <ns0:locus>AT3G60750</ns0:locus>
@@ -76,7 +76,7 @@
     </glyph>
     <glyph id="PGLP_DEPHOSPHO" class="macromolecule" compartmentRef="comp_peroxisome">
       <label text="2-PG Phosphatase" />
-      <bbox x="100.05" y="372.30" w="149.69" h="45.65" />
+      <bbox x="100.04" y="372.30" w="149.69" h="45.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="PGLP_DEPHOSPHO" compartment="peroxisome" mapmanBin="1.3.1">
           <ns0:locus>AT5G36700</ns0:locus>
@@ -115,7 +115,7 @@
     </glyph>
     <glyph id="SERINE_HYDROXYMETHYL_TF" class="macromolecule" compartmentRef="comp_mitochondrial_matrix">
       <label text="Serine Hydroxymethyl-TF" />
-      <bbox x="304.80" y="531.62" w="196.44" h="45.65" />
+      <bbox x="304.80" y="531.62" w="196.43" h="45.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="SERINE_HYDROXYMETHYL_TF" compartment="mitochondrial_matrix" mapmanBin="1.3.5">
           <ns0:locus>AT4G37930</ns0:locus>
@@ -124,7 +124,7 @@
     </glyph>
     <glyph id="GLYCINE_DECARBOXYLASE" class="complex" compartmentRef="comp_mitochondrial_matrix">
       <label text="Glycine Decarboxylase (GDC)" />
-      <bbox x="533.24" y="520.62" w="223.13" h="67.65" />
+      <bbox x="533.24" y="520.62" w="223.12" h="67.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="GLYCINE_DECARBOXYLASE" compartment="mitochondrial_matrix" mapmanBin="1.3.4">
           <ns0:locus>AT2G35370</ns0:locus>
@@ -142,8 +142,8 @@
       <end x="178.44" y="372.30" />
     </arc>
     <arc id="arc_2" class="consumption" source="PGA_REDUCTION" target="TRIOSE_ISOMERIZATION">
-      <start x="473.42" y="135.82" />
-      <end x="505.42" y="135.82" />
+      <start x="473.41" y="135.82" />
+      <end x="505.41" y="135.82" />
     </arc>
     <arc id="arc_3" class="consumption" source="TRIOSE_ISOMERIZATION" target="ALDOLASE_FBPASE">
       <start x="588.65" y="158.65" />
@@ -154,12 +154,12 @@
       <end x="485.80" y="243.47" />
     </arc>
     <arc id="arc_5" class="consumption" source="TRANSKETOLASE_SBPASE" target="PRK_REGENERATION">
-      <start x="296.14" y="243.47" />
-      <end x="264.14" y="243.47" />
+      <start x="296.13" y="243.47" />
+      <end x="264.13" y="243.47" />
     </arc>
     <arc id="arc_6" class="consumption" source="PRK_REGENERATION" target="RUBISCO_CARBOXYLATION">
-      <start x="187.59" y="220.65" />
-      <end x="204.19" y="169.65" />
+      <start x="187.58" y="220.65" />
+      <end x="204.18" y="169.65" />
     </arc>
     <arc id="arc_7" class="consumption" source="PGLP_DEPHOSPHO" target="GLYCOLATE_OXIDASE">
       <start x="249.74" y="395.12" />
@@ -171,7 +171,7 @@
     </arc>
     <arc id="arc_9" class="consumption" source="GLUTAMATE_GLYOXYLATE_AT" target="GLYCINE_DECARBOXYLASE">
       <start x="593.09" y="428.94" />
-      <end x="630.87" y="520.62" />
+      <end x="630.86" y="520.62" />
     </arc>
     <arc id="arc_10" class="consumption" source="GLYCINE_DECARBOXYLASE" target="SERINE_HYDROXYMETHYL_TF">
       <start x="533.24" y="554.45" />

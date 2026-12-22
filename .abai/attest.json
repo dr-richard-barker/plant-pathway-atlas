@@ -1,9 +1,9 @@
 {
-  "digest": "87ecd7e2a853d4540a4e2114497d3a12007027bfee367342c60362556a57dfce",
-  "files": 197,
+  "digest": "e55516e97b5c842b21420ba57b7b1aa1b0dd05922b4a369c4a95f456e2dd6385",
+  "files": 219,
   "verdict": "clear",
   "standard": "ABAI-QC-2026",
   "note": "Plant Pathway Atlas verified: 0 blocklist violations, grounded citations, schema valid, FAIR manifest synchronized.",
-  "checked_at": "2026-09-30T14:56:24.778075+00:00",
-  "head": "f76b6d8977122febdbf5d3b79ced5da82f66b775"
+  "checked_at": "2026-11-20T00:32:24.450187+00:00",
+  "head": "2de4d1216043573b4a95ae0428b5930806948ef0"
 }

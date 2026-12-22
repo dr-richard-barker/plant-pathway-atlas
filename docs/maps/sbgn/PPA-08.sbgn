@@ -8,11 +8,11 @@
     </glyph>
     <glyph id="comp_endoplasmic_reticulum" class="compartment">
       <label text="Endoplasmic Reticulum" />
-      <bbox x="45.27" y="332.66" w="761.36" h="111.65" />
+      <bbox x="45.28" y="332.66" w="761.35" h="111.65" />
     </glyph>
     <glyph id="comp_vacuole" class="compartment">
       <label text="Vacuole" />
-      <bbox x="45.81" y="462.30" w="760.28" h="127.01" />
+      <bbox x="45.59" y="462.30" w="760.72" h="127.01" />
     </glyph>
     <glyph id="PAL_PHENYLALANINE_LYASE" class="macromolecule" compartmentRef="comp_cytosol">
       <label text="Phenylalanine Ammonia-Lyase" />
@@ -76,7 +76,7 @@
     </glyph>
     <glyph id="CHALCONE_SYNTHASE_TT4" class="macromolecule" compartmentRef="comp_endoplasmic_reticulum">
       <label text="Chalcone Synthase (CHS)" />
-      <bbox x="71.27" y="372.66" w="206.38" h="45.65" />
+      <bbox x="71.28" y="372.66" w="206.37" h="45.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="CHALCONE_SYNTHASE_TT4" compartment="endoplasmic_reticulum" mapmanBin="16.3.1">
           <ns0:locus>AT5G13930</ns0:locus>
@@ -103,7 +103,7 @@
     </glyph>
     <glyph id="DFR_REDUCTASE_TT3" class="macromolecule" compartmentRef="comp_vacuole">
       <label text="Dihydroflavonol Reductase (DFR)" />
-      <bbox x="71.81" y="502.30" w="208.39" h="61.01" />
+      <bbox x="71.59" y="502.30" w="208.82" h="61.01" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="DFR_REDUCTASE_TT3" compartment="vacuole" mapmanBin="16.3.4">
           <ns0:locus>AT5G42800</ns0:locus>
@@ -112,7 +112,7 @@
     </glyph>
     <glyph id="ANS_LDOX_SYNTHASE" class="macromolecule" compartmentRef="comp_vacuole">
       <label text="Anthocyanidin Synthase (ANS)" />
-      <bbox x="312.20" y="509.98" w="234.16" h="45.65" />
+      <bbox x="312.42" y="509.98" w="234.16" h="45.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="ANS_LDOX_SYNTHASE" compartment="vacuole" mapmanBin="16.3.5">
           <ns0:locus>AT4G22880</ns0:locus>
@@ -121,7 +121,7 @@
     </glyph>
     <glyph id="ANTHOCYANIN_EXPORT_TT19" class="macromolecule" compartmentRef="comp_vacuole">
       <label text="Glutathione S-Transferase (TT19)" />
-      <bbox x="578.35" y="502.30" w="201.74" h="61.01" />
+      <bbox x="578.58" y="502.30" w="201.73" h="61.01" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="ANTHOCYANIN_EXPORT_TT19" compartment="vacuole" mapmanBin="16.3.6">
           <ns0:locus>AT5G17220</ns0:locus>
@@ -161,16 +161,16 @@
       <end x="542.05" y="395.48" />
     </arc>
     <arc id="arc_8" class="consumption" source="FLAVANONE_3_HYDROXYLASE" target="DFR_REDUCTASE_TT3">
-      <start x="580.68" y="418.30" />
+      <start x="580.67" y="418.30" />
       <end x="283.81" y="502.30" />
     </arc>
     <arc id="arc_9" class="consumption" source="DFR_REDUCTASE_TT3" target="ANS_LDOX_SYNTHASE">
-      <start x="280.20" y="532.81" />
-      <end x="312.20" y="532.81" />
+      <start x="280.42" y="532.81" />
+      <end x="312.42" y="532.81" />
     </arc>
     <arc id="arc_10" class="consumption" source="ANS_LDOX_SYNTHASE" target="ANTHOCYANIN_EXPORT_TT19">
-      <start x="546.35" y="532.81" />
-      <end x="578.35" y="532.81" />
+      <start x="546.58" y="532.81" />
+      <end x="578.58" y="532.81" />
     </arc>
   </map>
 </sbgn>

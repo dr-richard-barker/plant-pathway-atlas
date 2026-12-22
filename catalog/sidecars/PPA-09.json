@@ -227,11 +227,11 @@
       "from": "AUXIN_BIOSYNTHESIS",
       "to": "PIN_POLAR_TRANSPORTERS",
       "start": [
-        278.51093750000007,
+        277.9160937500001,
         135.824
       ],
       "end": [
-        310.51093750000007,
+        309.9160937500001,
         135.824
       ],
       "class": "flux",
@@ -241,11 +241,11 @@
       "from": "PIN_POLAR_TRANSPORTERS",
       "to": "AUXIN_RECEPTOR_TIR1",
       "start": [
-        502.82843750000006,
+        503.39515625000007,
         135.824
       ],
       "end": [
-        534.8284375000001,
+        535.3951562500001,
         135.824
       ],
       "class": "flux",
@@ -255,11 +255,11 @@
       "from": "ABA_BIOSYNTHESIS_NCED3",
       "to": "PYR_PYL_RECEPTORS",
       "start": [
-        264.93668750000006,
+        264.9198359375,
         243.472
       ],
       "end": [
-        296.93668750000006,
+        296.9198359375,
         243.472
       ],
       "class": "flux",
@@ -269,11 +269,11 @@
       "from": "PYR_PYL_RECEPTORS",
       "to": "SNRK2_KINASE_OST1",
       "start": [
-        492.9010625000001,
+        492.8832734375,
         243.472
       ],
       "end": [
-        524.9010625000001,
+        524.8832734375001,
         243.47199999999998
       ],
       "class": "flux",
@@ -283,11 +283,11 @@
       "from": "JA_BIOSYNTHESIS_LOX_AOS",
       "to": "COI1_JAZ_DEREPRESSION",
       "start": [
-        244.52750000000003,
+        244.52,
         351.12
       ],
       "end": [
-        276.52750000000003,
+        276.52,
         351.12
       ],
       "class": "flux",
@@ -297,11 +297,11 @@
       "from": "COI1_JAZ_DEREPRESSION",
       "to": "MYC2_TRANSCRIPTION",
       "start": [
-        521.54375,
+        521.53859375,
         351.12
       ],
       "end": [
-        553.54375,
+        553.53859375,
         351.12
       ],
       "class": "flux",
@@ -311,11 +311,11 @@
       "from": "GA_GID1_DELLA_CASCADE",
       "to": "NUCLEAR_TRANSCRIPTION_FACTORS",
       "start": [
-        262.118,
+        262.10932812499993,
         502.768
       ],
       "end": [
-        554.5240000000001,
+        554.513078125,
         502.768
       ],
       "class": "flux",
@@ -325,11 +325,11 @@
       "from": "ETHYLENE_ETR1_EIN2",
       "to": "NUCLEAR_TRANSCRIPTION_FACTORS",
       "start": [
-        522.524,
+        522.513078125,
         502.768
       ],
       "end": [
-        554.5240000000001,
+        554.513078125,
         502.768
       ],
       "class": "flux",

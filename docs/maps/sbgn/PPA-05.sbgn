@@ -4,19 +4,19 @@
     <bbox x="-18.00" y="0.00" w="920.00" h="780.24" />
     <glyph id="comp_plasma_membrane" class="compartment">
       <label text="Plasma Membrane" />
-      <bbox x="74.97" y="62.00" w="622.17" h="133.65" />
+      <bbox x="74.96" y="62.00" w="622.17" h="133.65" />
     </glyph>
     <glyph id="comp_chloroplast_stroma" class="compartment">
       <label text="Chloroplast Stroma" />
-      <bbox x="14.59" y="213.65" w="742.92" h="241.30" />
+      <bbox x="14.58" y="213.65" w="742.93" h="241.30" />
     </glyph>
     <glyph id="comp_cytosol" class="compartment">
       <label text="Cytosol" />
-      <bbox x="14.00" y="472.94" w="744.11" h="237.30" />
+      <bbox x="14.00" y="472.94" w="744.09" h="237.30" />
     </glyph>
     <glyph id="RBOH_BURST" class="complex" compartmentRef="comp_plasma_membrane">
       <label text="NADPH Oxidases (RBOH)" />
-      <bbox x="100.97" y="102.00" w="193.12" h="67.65" />
+      <bbox x="100.96" y="102.00" w="193.12" h="67.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="RBOH_BURST" compartment="plasma_membrane" mapmanBin="21.4">
           <ns0:locus>AT5G47910</ns0:locus>
@@ -26,21 +26,21 @@
     </glyph>
     <glyph id="APOPLAST_H2O2" class="simple chemical" compartmentRef="comp_plasma_membrane">
       <label text="Apoplastic H2O2" />
-      <bbox x="326.08" y="113.00" w="139.05" h="45.65" />
+      <bbox x="326.07" y="113.00" w="139.05" h="45.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="APOPLAST_H2O2" compartment="plasma_membrane" />
       </extension>
     </glyph>
     <glyph id="METABOLIC_ROS_LEAK" class="simple chemical" compartmentRef="comp_plasma_membrane">
       <label text="Organellar ROS Leaks" />
-      <bbox x="497.13" y="113.00" w="174.01" h="45.65" />
+      <bbox x="497.12" y="113.00" w="174.01" h="45.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="METABOLIC_ROS_LEAK" compartment="plasma_membrane" />
       </extension>
     </glyph>
     <glyph id="FSD_SOD_PLASTID" class="macromolecule" compartmentRef="comp_chloroplast_stroma">
       <label text="Fe Superoxide Dismutase" />
-      <bbox x="59.29" y="264.65" w="198.56" h="45.65" />
+      <bbox x="59.27" y="264.65" w="198.57" h="45.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="FSD_SOD_PLASTID" compartment="chloroplast_stroma" mapmanBin="21.1">
           <ns0:locus>AT4G25100</ns0:locus>
@@ -51,7 +51,7 @@
     </glyph>
     <glyph id="ASCORBATE_PEROXIDASE" class="complex" compartmentRef="comp_chloroplast_stroma">
       <label text="Ascorbate Peroxidase (APX)" />
-      <bbox x="289.85" y="253.65" w="216.75" h="67.65" />
+      <bbox x="289.84" y="253.65" w="216.75" h="67.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="ASCORBATE_PEROXIDASE" compartment="chloroplast_stroma" mapmanBin="21.2">
           <ns0:locus>AT1G07890</ns0:locus>
@@ -63,7 +63,7 @@
     </glyph>
     <glyph id="PEROXIREDOXINS" class="complex" compartmentRef="comp_chloroplast_stroma">
       <label text="Peroxiredoxins (Prx)" />
-      <bbox x="538.61" y="253.65" w="174.21" h="67.65" />
+      <bbox x="538.59" y="253.65" w="174.23" h="67.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="PEROXIREDOXINS" compartment="chloroplast_stroma" mapmanBin="21.2">
           <ns0:locus>AT3G11630</ns0:locus>
@@ -74,7 +74,7 @@
     </glyph>
     <glyph id="MDHAR_ENZYME" class="macromolecule" compartmentRef="comp_chloroplast_stroma">
       <label text="Monodehydroascorbate Reductase" />
-      <bbox x="40.59" y="364.62" w="186.21" h="61.01" />
+      <bbox x="40.58" y="364.62" w="186.21" h="61.01" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="MDHAR_ENZYME" compartment="chloroplast_stroma" mapmanBin="21.2">
           <ns0:locus>AT1G63940</ns0:locus>
@@ -85,7 +85,7 @@
     </glyph>
     <glyph id="DHAR_ENZYME" class="macromolecule" compartmentRef="comp_chloroplast_stroma">
       <label text="Dehydroascorbate Reductase" />
-      <bbox x="258.81" y="372.30" w="225.53" h="45.65" />
+      <bbox x="258.80" y="372.30" w="225.53" h="45.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="DHAR_ENZYME" compartment="chloroplast_stroma" mapmanBin="21.2">
           <ns0:locus>AT1G19570</ns0:locus>
@@ -125,7 +125,7 @@
     </glyph>
     <glyph id="CATALASE_SCAVENGING" class="complex" compartmentRef="comp_cytosol">
       <label text="Catalases (CAT)" />
-      <bbox x="529.38" y="512.94" w="202.73" h="67.65" />
+      <bbox x="529.38" y="512.94" w="202.71" h="67.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="CATALASE_SCAVENGING" compartment="cytosol" mapmanBin="21.3">
           <ns0:locus>AT1G20630</ns0:locus>
@@ -136,7 +136,7 @@
     </glyph>
     <glyph id="NPR1_TRANSLOCATION" class="macromolecule" compartmentRef="comp_cytosol">
       <label text="NPR1 Redox Monomerization" />
-      <bbox x="88.08" y="629.59" w="222.06" h="45.65" />
+      <bbox x="88.07" y="629.59" w="222.06" h="45.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="NPR1_TRANSLOCATION" compartment="cytosol" mapmanBin="20.1">
           <ns0:locus>AT1G64280</ns0:locus>
@@ -145,7 +145,7 @@
     </glyph>
     <glyph id="GLUTAREDOXIN_FAMILY" class="macromolecule" compartmentRef="comp_cytosol">
       <label text="Glutaredoxins (Grx)" />
-      <bbox x="342.14" y="620.59" w="159.79" h="63.65" />
+      <bbox x="342.13" y="620.59" w="159.79" h="63.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="GLUTAREDOXIN_FAMILY" compartment="cytosol" mapmanBin="21.6">
           <ns0:locus>AT2G30540</ns0:locus>
@@ -157,7 +157,7 @@
     </glyph>
     <glyph id="THIOREDOXIN_FAMILY" class="macromolecule" compartmentRef="comp_cytosol">
       <label text="Thioredoxins (Trx)" />
-      <bbox x="533.93" y="620.59" w="150.10" h="63.65" />
+      <bbox x="533.92" y="620.59" w="150.10" h="63.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="THIOREDOXIN_FAMILY" compartment="cytosol" mapmanBin="21.5">
           <ns0:locus>AT3G51030</ns0:locus>
@@ -169,56 +169,56 @@
       </extension>
     </glyph>
     <arc id="arc_0" class="consumption" source="RBOH_BURST" target="APOPLAST_H2O2">
-      <start x="294.08" y="135.82" />
-      <end x="326.08" y="135.82" />
+      <start x="294.07" y="135.82" />
+      <end x="326.07" y="135.82" />
     </arc>
     <arc id="arc_1" class="consumption" source="METABOLIC_ROS_LEAK" target="CSD_SOD_CYT">
       <start x="560.08" y="158.65" />
       <end x="186.74" y="512.94" />
     </arc>
     <arc id="arc_2" class="consumption" source="METABOLIC_ROS_LEAK" target="FSD_SOD_PLASTID">
-      <start x="520.09" y="158.65" />
-      <end x="222.62" y="264.65" />
+      <start x="520.08" y="158.65" />
+      <end x="222.61" y="264.65" />
     </arc>
     <arc id="arc_3" class="consumption" source="METABOLIC_ROS_LEAK" target="MSD_SOD_MITO">
       <start x="573.67" y="158.65" />
       <end x="406.25" y="523.94" />
     </arc>
     <arc id="arc_4" class="consumption" source="FSD_SOD_PLASTID" target="ASCORBATE_PEROXIDASE">
-      <start x="257.85" y="287.47" />
-      <end x="289.85" y="287.47" />
+      <start x="257.84" y="287.47" />
+      <end x="289.84" y="287.47" />
     </arc>
     <arc id="arc_5" class="consumption" source="CSD_SOD_CYT" target="ASCORBATE_PEROXIDASE">
       <start x="183.33" y="512.94" />
-      <end x="365.99" y="321.30" />
+      <end x="365.98" y="321.30" />
     </arc>
     <arc id="arc_6" class="consumption" source="ASCORBATE_PEROXIDASE" target="MDHAR_ENZYME">
-      <start x="315.11" y="321.30" />
-      <end x="208.66" y="364.62" />
+      <start x="315.10" y="321.30" />
+      <end x="208.65" y="364.62" />
     </arc>
     <arc id="arc_7" class="consumption" source="MDHAR_ENZYME" target="DHAR_ENZYME">
-      <start x="226.81" y="395.12" />
-      <end x="258.81" y="395.12" />
+      <start x="226.80" y="395.12" />
+      <end x="258.80" y="395.12" />
     </arc>
     <arc id="arc_8" class="consumption" source="DHAR_ENZYME" target="GLUTATHIONE_REDUCTASE">
       <start x="484.33" y="395.12" />
       <end x="516.33" y="395.12" />
     </arc>
     <arc id="arc_9" class="catalysis" source="ASCORBATE_PEROXIDASE" target="PEROXIREDOXINS">
-      <start x="506.61" y="287.47" />
-      <end x="538.61" y="287.47" />
+      <start x="506.59" y="287.47" />
+      <end x="538.59" y="287.47" />
     </arc>
     <arc id="arc_10" class="consumption" source="PEROXIREDOXINS" target="THIOREDOXIN_FAMILY">
-      <start x="624.16" y="321.30" />
-      <end x="610.44" y="620.59" />
+      <start x="624.15" y="321.30" />
+      <end x="610.43" y="620.59" />
     </arc>
     <arc id="arc_11" class="stimulation" source="THIOREDOXIN_FAMILY" target="NPR1_TRANSLOCATION">
-      <start x="533.93" y="652.42" />
-      <end x="310.14" y="652.42" />
+      <start x="533.92" y="652.42" />
+      <end x="310.13" y="652.42" />
     </arc>
     <arc id="arc_12" class="consumption" source="METABOLIC_ROS_LEAK" target="CATALASE_SCAVENGING">
       <start x="586.72" y="158.65" />
-      <end x="626.91" y="512.94" />
+      <end x="626.90" y="512.94" />
     </arc>
   </map>
 </sbgn>

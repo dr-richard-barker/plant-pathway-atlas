@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 920 680" width="920" height="680" data-theme="light" data-map-id="PPA-07"><defs><style>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 974 680" width="974" height="680" data-theme="light" data-map-id="PPA-07" data-base-width="920" data-illustrations="on"><defs><style>
 :root {
   --ppa-bg: #ffffff;
   --ppa-ink: #0f172a;
@@ -12,6 +12,21 @@
   --ppa-accent: #0284c7;
   --ppa-up: #D55E00;
   --ppa-down: #0072B2;
+  --ppa-illust-panel-fill: rgba(15, 23, 42, 0.025);
+  --ppa-illust-panel-stroke: rgba(15, 23, 42, 0.18);
+  --ppa-illust-stroke: #334155;
+  --ppa-illust-membrane: #cbd5e1;
+  --ppa-illust-protein: #e2e8f0;
+  --ppa-illust-accent: #0284c7;
+  --ppa-illust-green: #059669;
+  --ppa-illust-chloroplast: rgba(5, 150, 105, 0.14);
+  --ppa-illust-amber: #b45309;
+  --ppa-illust-mito: rgba(217, 119, 6, 0.14);
+  --ppa-illust-mito-inner: rgba(255, 255, 255, 0.55);
+  --ppa-illust-purple: #7e22ce;
+  --ppa-illust-purple-fill: rgba(126, 34, 206, 0.12);
+  --ppa-illust-blue: #1d4ed8;
+  --ppa-illust-blue-fill: rgba(29, 78, 216, 0.12);
 }
 :root[data-theme="dark"] {
   --ppa-bg: #0b0f17;
@@ -26,6 +41,21 @@
   --ppa-accent: #38bdf8;
   --ppa-up: #ea580c;
   --ppa-down: #38bdf8;
+  --ppa-illust-panel-fill: rgba(255, 255, 255, 0.03);
+  --ppa-illust-panel-stroke: rgba(255, 255, 255, 0.2);
+  --ppa-illust-stroke: #94a3b8;
+  --ppa-illust-membrane: #475569;
+  --ppa-illust-protein: #1e293b;
+  --ppa-illust-accent: #38bdf8;
+  --ppa-illust-green: #34d399;
+  --ppa-illust-chloroplast: rgba(52, 211, 153, 0.15);
+  --ppa-illust-amber: #fbbf24;
+  --ppa-illust-mito: rgba(251, 191, 36, 0.14);
+  --ppa-illust-mito-inner: rgba(15, 23, 42, 0.55);
+  --ppa-illust-purple: #c084fc;
+  --ppa-illust-purple-fill: rgba(192, 132, 252, 0.14);
+  --ppa-illust-blue: #60a5fa;
+  --ppa-illust-blue-fill: rgba(96, 165, 250, 0.15);
 }
 
 .ppa-canvas { fill: var(--ppa-bg, #ffffff); }
@@ -83,117 +113,144 @@ text { font-family: 'DejaVu Sans', 'Helvetica Neue', Helvetica, Arial, sans-seri
   stroke-dasharray: 3 2;
   stroke: var(--ppa-hairline);
 }
+.ppa-illustration-layer {
+  pointer-events: none;
+}
+.ppa-illust-caption {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  fill: var(--ppa-ink-soft);
+  text-anchor: middle;
+}
+.ppa-illust-micro {
+  font-size: 8px;
+  font-weight: 600;
+  fill: var(--ppa-ink-soft);
+  text-anchor: middle;
+}
+svg[data-illustrations="off"] .ppa-illustration-layer,
+svg.ppa-no-illustrations .ppa-illustration-layer {
+  display: none;
+}
 </style>
 <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="var(--ppa-edge)" /></marker>
 <marker id="inhibit" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto"><line x1="5" y1="1" x2="5" y2="9" stroke="var(--ppa-edge)" stroke-width="2" /></marker>
 </defs>
-<rect class="ppa-canvas" width="920" height="680" />
+<rect class="ppa-canvas" width="974" height="680" />
+<g id="ppa-illustrations" class="ppa-illustration-layer" aria-hidden="true">
+<line x1="764.8" y1="128.8" x2="778.8" y2="128.8" stroke="var(--ppa-illust-panel-stroke)" stroke-width="1.2" stroke-dasharray="2 2" />
+<g class="ppa-illust-card"><rect x="780.8" y="62.0" width="176.0" height="133.6" rx="10" fill="var(--ppa-illust-panel-fill)" stroke="var(--ppa-illust-panel-stroke)" stroke-width="1" stroke-dasharray="3 3" /><text class="ppa-illust-caption" x="868.8" y="187.6">Cytosolic Enzyme Surface</text></g><g class="ppa-illust-protein"><circle cx="860.8" cy="118.8" r="7" fill="var(--ppa-illust-protein)" stroke="var(--ppa-illust-green)" stroke-width="1.0" /><circle cx="876.8" cy="118.8" r="7" fill="var(--ppa-illust-protein)" stroke="var(--ppa-illust-green)" stroke-width="1.0" /><circle cx="858.8" cy="129.8" r="7" fill="var(--ppa-illust-protein)" stroke="var(--ppa-illust-green)" stroke-width="1.0" /><circle cx="878.8" cy="129.8" r="7" fill="var(--ppa-illust-protein)" stroke="var(--ppa-illust-green)" stroke-width="1.0" /><circle cx="868.8" cy="115.8" r="6.5" fill="var(--ppa-illust-protein)" stroke="var(--ppa-illust-green)" stroke-width="1.0" /><circle cx="868.8" cy="132.8" r="6.5" fill="var(--ppa-illust-protein)" stroke="var(--ppa-illust-green)" stroke-width="1.0" /><circle cx="868.8" cy="124.8" r="5.5" fill="var(--ppa-illust-green)" opacity="0.45" /></g>
+<line x1="763.6" y1="386.1" x2="778.8" y2="386.1" stroke="var(--ppa-illust-panel-stroke)" stroke-width="1.2" stroke-dasharray="2 2" />
+<g class="ppa-illust-card"><rect x="780.8" y="213.6" width="176.0" height="344.9" rx="10" fill="var(--ppa-illust-panel-fill)" stroke="var(--ppa-illust-panel-stroke)" stroke-width="1" stroke-dasharray="3 3" /><text class="ppa-illust-caption" x="868.8" y="550.6">Rubisco &amp; Stroma</text></g><g class="ppa-illust-organelle"><ellipse cx="868.8" cy="364.1" rx="54.0" ry="30.0" fill="var(--ppa-illust-chloroplast)" stroke="var(--ppa-illust-green)" stroke-width="1.6" /><ellipse cx="868.8" cy="364.1" rx="50.0" ry="26.0" fill="none" stroke="var(--ppa-illust-green)" stroke-width="0.9" stroke-dasharray="3 2" opacity="0.7" /><line x1="834.8" y1="364.1" x2="902.8" y2="364.1" stroke="var(--ppa-illust-green)" stroke-width="1.3" opacity="0.75" /><line x1="840.8" y1="356.1" x2="896.8" y2="370.1" stroke="var(--ppa-illust-green)" stroke-width="1.0" opacity="0.55" /><rect x="833.8" y="355.7" width="18" height="3.2" rx="1.6" fill="var(--ppa-illust-green)" opacity="0.72" /><rect x="833.8" y="360.1" width="18" height="3.2" rx="1.6" fill="var(--ppa-illust-green)" opacity="0.72" /><rect x="833.8" y="364.5" width="18" height="3.2" rx="1.6" fill="var(--ppa-illust-green)" opacity="0.72" /><rect x="833.8" y="368.9" width="18" height="3.2" rx="1.6" fill="var(--ppa-illust-green)" opacity="0.72" /><rect x="859.8" y="353.6" width="18" height="3.2" rx="1.6" fill="var(--ppa-illust-green)" opacity="0.72" /><rect x="859.8" y="358.0" width="18" height="3.2" rx="1.6" fill="var(--ppa-illust-green)" opacity="0.72" /><rect x="859.8" y="362.4" width="18" height="3.2" rx="1.6" fill="var(--ppa-illust-green)" opacity="0.72" /><rect x="859.8" y="366.8" width="18" height="3.2" rx="1.6" fill="var(--ppa-illust-green)" opacity="0.72" /><rect x="859.8" y="371.2" width="18" height="3.2" rx="1.6" fill="var(--ppa-illust-green)" opacity="0.72" /><rect x="885.8" y="355.7" width="18" height="3.2" rx="1.6" fill="var(--ppa-illust-green)" opacity="0.72" /><rect x="885.8" y="360.1" width="18" height="3.2" rx="1.6" fill="var(--ppa-illust-green)" opacity="0.72" /><rect x="885.8" y="364.5" width="18" height="3.2" rx="1.6" fill="var(--ppa-illust-green)" opacity="0.72" /><rect x="885.8" y="368.9" width="18" height="3.2" rx="1.6" fill="var(--ppa-illust-green)" opacity="0.72" /></g><g class="ppa-illust-protein"><circle cx="860.8" cy="420.1" r="7" fill="var(--ppa-illust-protein)" stroke="var(--ppa-illust-green)" stroke-width="1.0" /><circle cx="876.8" cy="420.1" r="7" fill="var(--ppa-illust-protein)" stroke="var(--ppa-illust-green)" stroke-width="1.0" /><circle cx="858.8" cy="431.1" r="7" fill="var(--ppa-illust-protein)" stroke="var(--ppa-illust-green)" stroke-width="1.0" /><circle cx="878.8" cy="431.1" r="7" fill="var(--ppa-illust-protein)" stroke="var(--ppa-illust-green)" stroke-width="1.0" /><circle cx="868.8" cy="417.1" r="6.5" fill="var(--ppa-illust-protein)" stroke="var(--ppa-illust-green)" stroke-width="1.0" /><circle cx="868.8" cy="434.1" r="6.5" fill="var(--ppa-illust-protein)" stroke="var(--ppa-illust-green)" stroke-width="1.0" /><circle cx="868.8" cy="426.1" r="5.5" fill="var(--ppa-illust-green)" opacity="0.45" /></g><text class="ppa-illust-micro" x="868.8" y="450.1">Rubisco L8S8</text>
+</g>
 <text class="ppa-title" x="40.0" y="36.0">Nitrogen &amp; Sulfur Primary Assimilation</text>
 <text class="ppa-subtitle" x="40.0" y="56.0">Nitrate and sulfate reduction, GS-GOGAT ammonium incorporation, and cysteine/methionine biosynthesis</text>
-<rect class="ppa-compartment-band" x="14.0" y="62.0" width="749.0" height="133.6" />
+<rect class="ppa-compartment-band" x="14.0" y="62.0" width="748.8" height="133.6" />
 <text class="ppa-compartment-title" x="28.0" y="80.0">Cytosol</text>
-<rect class="ppa-compartment-band" x="15.3" y="213.6" width="746.4" height="344.9" />
-<text class="ppa-compartment-title" x="29.3" y="231.6">Chloroplast Stroma</text>
-<path d="M 251.1 135.8 L 283.1 135.8" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
-<text class="ppa-edge-label" x="267.1" y="131.8">NO3-</text>
-<path d="M 329.5 167.6 L 170.5 264.6" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
-<text class="ppa-edge-label" x="250.0" y="212.1">NO2-</text>
-<path d="M 224.8 287.5 L 256.8 287.5" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
-<text class="ppa-edge-label" x="240.8" y="283.5">NH4+</text>
-<path d="M 467.1 287.5 L 499.1 287.5" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
-<text class="ppa-edge-label" x="483.1" y="283.5">Glutamine</text>
-<path d="M 499.1 287.5 L 467.1 287.5" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
-<text class="ppa-edge-label" x="483.1" y="283.5">Glutamate recycled</text>
-<path d="M 735.7 287.5 C 777.0 287.5, 777.0 135.8, 737.0 135.8" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
-<text class="ppa-edge-label" x="781.0" y="211.6">Aspartate Pool</text>
-<path d="M 291.9 393.1 L 323.9 393.1" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
-<text class="ppa-edge-label" x="307.9" y="389.1">SO4(2-)</text>
-<path d="M 503.8 393.1 L 535.8 393.1" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
-<text class="ppa-edge-label" x="519.8" y="389.1">APS</text>
-<path d="M 621.3 424.9 L 633.4 475.9" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<rect class="ppa-compartment-band" x="15.2" y="213.6" width="746.4" height="344.9" />
+<text class="ppa-compartment-title" x="29.2" y="231.6">Chloroplast Stroma</text>
+<path d="M 250.9 135.8 L 282.9 135.8" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="266.9" y="131.8">NO3-</text>
+<path d="M 329.3 167.6 L 170.3 264.6" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="249.8" y="212.1">NO2-</text>
+<path d="M 224.7 287.5 L 256.7 287.5" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="240.7" y="283.5">NH4+</text>
+<path d="M 467.0 287.5 L 499.0 287.5" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="483.0" y="283.5">Glutamine</text>
+<path d="M 499.0 287.5 L 467.0 287.5" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="483.0" y="283.5">Glutamate recycled</text>
+<path d="M 735.6 287.5 C 776.8 287.5, 776.8 135.8, 736.8 135.8" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="780.8" y="211.6">Aspartate Pool</text>
+<path d="M 291.8 393.1 L 323.8 393.1" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="307.8" y="389.1">SO4(2-)</text>
+<path d="M 503.7 393.1 L 535.7 393.1" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="519.7" y="389.1">APS</text>
+<path d="M 621.2 424.9 L 633.3 475.9" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
 <text class="ppa-edge-label" x="627.3" y="446.4">Sulfite (SO3(2-))</text>
-<path d="M 542.3 498.8 L 510.3 498.8" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
-<text class="ppa-edge-label" x="526.3" y="494.8">Sulfide (S(2-))</text>
-<path d="M 313.7 498.8 L 281.7 498.8" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
-<text class="ppa-edge-label" x="297.7" y="494.8">Cysteine</text>
+<path d="M 542.0 498.8 L 510.0 498.8" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="526.0" y="494.8">Sulfide (S(2-))</text>
+<path d="M 313.4 498.8 L 281.4 498.8" stroke="var(--ppa-edge)" stroke-width="1.6" fill="none" marker-end="url(#arrow)"  />
+<text class="ppa-edge-label" x="297.4" y="494.8">Cysteine</text>
 <g class="ppa-node family " id="node-NITRATE_TRANSPORTERS" data-node-id="NITRATE_TRANSPORTERS" data-loci="AT1G12110,AT1G08090" data-bin="34.4">
-<rect x="40.0" y="104.0" width="211.1" height="63.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
-<text class="ppa-label" x="145.6" y="122.0">Nitrate Transporters (NRT)</text>
-<text class="ppa-sub" x="145.6" y="137.4">BIN 34.4 NRT1.1 / NRT2.1 Dual-Affinity</text>
-<rect class="ppa-family-tile" x="133.6" y="151.6" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
-<rect class="ppa-family-tile" x="145.6" y="151.6" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect x="40.0" y="104.0" width="210.9" height="63.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="145.5" y="122.0">Nitrate Transporters (NRT)</text>
+<text class="ppa-sub" x="145.5" y="137.4">BIN 34.4 NRT1.1 / NRT2.1 Dual-Affinity</text>
+<rect class="ppa-family-tile" x="133.5" y="151.6" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="145.5" y="151.6" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
 </g>
 <g class="ppa-node family " id="node-NITRATE_REDUCTASE_NIA" data-node-id="NITRATE_REDUCTASE_NIA" data-loci="AT1G77760,AT1G37130" data-bin="12.1">
-<rect x="283.1" y="104.0" width="197.2" height="63.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
-<text class="ppa-label" x="381.7" y="122.0">Nitrate Reductase (NR)</text>
-<text class="ppa-sub" x="381.7" y="137.4">BIN 12.1 NIA1 / NIA2 Cytosolic Core</text>
-<rect class="ppa-family-tile" x="369.7" y="151.6" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
-<rect class="ppa-family-tile" x="381.7" y="151.6" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect x="282.9" y="104.0" width="197.2" height="63.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="381.5" y="122.0">Nitrate Reductase (NR)</text>
+<text class="ppa-sub" x="381.5" y="137.4">BIN 12.1 NIA1 / NIA2 Cytosolic Core</text>
+<rect class="ppa-family-tile" x="369.5" y="151.6" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="381.5" y="151.6" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
 </g>
 <g class="ppa-node complex " id="node-AMINO_ACID_EXPORT" data-node-id="AMINO_ACID_EXPORT" data-loci="AT2G30970,AT3G47340" data-bin="12.5">
-<rect x="512.3" y="102.0" width="224.7" height="67.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
-<text class="ppa-label" x="624.7" y="120.0">Aspartate &amp; Asparagine Core</text>
-<text class="ppa-sub" x="624.7" y="135.4">BIN 12.5 Aspartate Aminotransferase</text>
-<g class="ppa-subunit" data-locus="AT2G30970"><rect x="586.7" y="149.6" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="604.7" y="160.1">ASP1</text></g>
-<g class="ppa-subunit" data-locus="AT3G47340"><rect x="626.7" y="149.6" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="644.7" y="160.1">ASN1</text></g>
+<rect x="512.1" y="102.0" width="224.7" height="67.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="624.5" y="120.0">Aspartate &amp; Asparagine Core</text>
+<text class="ppa-sub" x="624.5" y="135.4">BIN 12.5 Aspartate Aminotransferase</text>
+<g class="ppa-subunit" data-locus="AT2G30970"><rect x="586.5" y="149.6" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="604.5" y="160.1">ASP1</text></g>
+<g class="ppa-subunit" data-locus="AT3G47340"><rect x="626.5" y="149.6" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="644.5" y="160.1">ASN1</text></g>
 </g>
 <g class="ppa-node simple " id="node-NITRITE_REDUCTASE_NIR" data-node-id="NITRITE_REDUCTASE_NIR" data-loci="AT2G15620" data-bin="12.2">
-<rect x="41.3" y="264.6" width="183.5" height="45.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
-<text class="ppa-label" x="133.0" y="282.6">Nitrite Reductase (NIR)</text>
-<text class="ppa-sub" x="133.0" y="298.0">BIN 12.2 NIR1 Plastid Reduction</text>
+<rect x="41.2" y="264.6" width="183.5" height="45.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="132.9" y="282.6">Nitrite Reductase (NIR)</text>
+<text class="ppa-sub" x="132.9" y="298.0">BIN 12.2 NIR1 Plastid Reduction</text>
 </g>
 <g class="ppa-node complex " id="node-GS_GLUTAMINE_SYNTH" data-node-id="GS_GLUTAMINE_SYNTH" data-loci="AT5G37600,AT5G35630" data-bin="12.3">
-<rect x="256.8" y="253.6" width="210.4" height="67.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
-<text class="ppa-label" x="362.0" y="271.6">Glutamine Synthetase (GS)</text>
-<text class="ppa-sub" x="362.0" y="287.0">BIN 12.3 GLN1 (Cyt) &amp; GLN2 (Chl)</text>
-<g class="ppa-subunit" data-locus="AT5G37600"><rect x="317.5" y="301.3" width="49.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="342.0" y="311.8">GLN1;1</text></g>
-<g class="ppa-subunit" data-locus="AT5G35630"><rect x="370.5" y="301.3" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="388.5" y="311.8">GLN2</text></g>
+<rect x="256.7" y="253.6" width="210.4" height="67.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="361.9" y="271.6">Glutamine Synthetase (GS)</text>
+<text class="ppa-sub" x="361.9" y="287.0">BIN 12.3 GLN1 (Cyt) &amp; GLN2 (Chl)</text>
+<g class="ppa-subunit" data-locus="AT5G37600"><rect x="317.4" y="301.3" width="49.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="341.9" y="311.8">GLN1;1</text></g>
+<g class="ppa-subunit" data-locus="AT5G35630"><rect x="370.4" y="301.3" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="388.4" y="311.8">GLN2</text></g>
 </g>
 <g class="ppa-node complex " id="node-GOGAT_GLUTAMATE_SYNTH" data-node-id="GOGAT_GLUTAMATE_SYNTH" data-loci="AT5G04140,AT5G53460" data-bin="12.4">
-<rect x="499.1" y="253.6" width="236.6" height="67.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
-<text class="ppa-label" x="617.4" y="271.6">Glutamate Synthase (GOGAT)</text>
-<text class="ppa-sub" x="617.4" y="287.0">BIN 12.4 Fd-GOGAT (GLU1) &amp; NADH-GOGAT</text>
-<g class="ppa-subunit" data-locus="AT5G04140"><rect x="579.4" y="301.3" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="597.4" y="311.8">GLU1</text></g>
-<g class="ppa-subunit" data-locus="AT5G53460"><rect x="619.4" y="301.3" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="637.4" y="311.8">GLT1</text></g>
+<rect x="499.0" y="253.6" width="236.6" height="67.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="617.3" y="271.6">Glutamate Synthase (GOGAT)</text>
+<text class="ppa-sub" x="617.3" y="287.0">BIN 12.4 Fd-GOGAT (GLU1) &amp; NADH-GOGAT</text>
+<g class="ppa-subunit" data-locus="AT5G04140"><rect x="579.3" y="301.3" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="597.3" y="311.8">GLU1</text></g>
+<g class="ppa-subunit" data-locus="AT5G53460"><rect x="619.3" y="301.3" width="36.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="637.3" y="311.8">GLT1</text></g>
 </g>
 <g class="ppa-node family " id="node-SULFATE_TRANSPORTERS" data-node-id="SULFATE_TRANSPORTERS" data-loci="AT4G08620,AT1G78000" data-bin="34.5">
-<rect x="70.2" y="361.3" width="221.7" height="63.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
-<text class="ppa-label" x="181.1" y="379.3">Sulfate Transporters (SULTR)</text>
-<text class="ppa-sub" x="181.1" y="394.7">BIN 34.5 High-Affinity SULTR1;1 / 1;2</text>
-<rect class="ppa-family-tile" x="169.1" y="408.9" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
-<rect class="ppa-family-tile" x="181.1" y="408.9" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect x="70.1" y="361.3" width="221.7" height="63.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="181.0" y="379.3">Sulfate Transporters (SULTR)</text>
+<text class="ppa-sub" x="181.0" y="394.7">BIN 34.5 High-Affinity SULTR1;1 / 1;2</text>
+<rect class="ppa-family-tile" x="169.0" y="408.9" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="181.0" y="408.9" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
 </g>
 <g class="ppa-node family " id="node-ATP_SULFURYLASE_APS" data-node-id="ATP_SULFURYLASE_APS" data-loci="AT3G22890,AT1G19920" data-bin="14.1">
-<rect x="323.9" y="361.3" width="179.9" height="63.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
-<text class="ppa-label" x="413.8" y="379.3">ATP Sulfurylase (APS)</text>
-<text class="ppa-sub" x="413.8" y="394.7">BIN 14.1 APS1 / APS2 Activation</text>
-<rect class="ppa-family-tile" x="401.8" y="408.9" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
-<rect class="ppa-family-tile" x="413.8" y="408.9" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect x="323.8" y="361.3" width="179.9" height="63.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="413.7" y="379.3">ATP Sulfurylase (APS)</text>
+<text class="ppa-sub" x="413.7" y="394.7">BIN 14.1 APS1 / APS2 Activation</text>
+<rect class="ppa-family-tile" x="401.7" y="408.9" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="413.7" y="408.9" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
 </g>
 <g class="ppa-node family " id="node-APS_REDUCTASE_APR" data-node-id="APS_REDUCTASE_APR" data-loci="AT4G04610,AT1G62180,AT4G21990" data-bin="14.2">
-<rect x="535.8" y="361.3" width="171.0" height="63.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
-<text class="ppa-label" x="621.3" y="379.3">APS Reductase (APR)</text>
-<text class="ppa-sub" x="621.3" y="394.7">BIN 14.2 APR1 / APR2 / APR3</text>
-<rect class="ppa-family-tile" x="603.3" y="408.9" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
-<rect class="ppa-family-tile" x="615.3" y="408.9" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
-<rect class="ppa-family-tile" x="627.3" y="408.9" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect x="535.7" y="361.3" width="171.0" height="63.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="621.2" y="379.3">APS Reductase (APR)</text>
+<text class="ppa-sub" x="621.2" y="394.7">BIN 14.2 APR1 / APR2 / APR3</text>
+<rect class="ppa-family-tile" x="603.2" y="408.9" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="615.2" y="408.9" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
+<rect class="ppa-family-tile" x="627.2" y="408.9" width="10.5" height="9" rx="1.5" fill="rgba(0,0,0,0.12)" stroke="var(--ppa-hairline)" stroke-width="0.5" />
 </g>
 <g class="ppa-node simple " id="node-CGS_METHIONINE_SYNTH" data-node-id="CGS_METHIONINE_SYNTH" data-loci="AT3G01120" data-bin="14.5">
-<rect x="52.5" y="475.9" width="229.2" height="45.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
-<text class="ppa-label" x="167.1" y="493.9">Cystathionine Synthase (CGS)</text>
-<text class="ppa-sub" x="167.1" y="509.3">BIN 14.5 CGS1 Methionine Precursor</text>
+<rect x="52.2" y="475.9" width="229.2" height="45.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="166.8" y="493.9">Cystathionine Synthase (CGS)</text>
+<text class="ppa-sub" x="166.8" y="509.3">BIN 14.5 CGS1 Methionine Precursor</text>
 </g>
 <g class="ppa-node complex " id="node-OASTL_CYSTEINE_SYNTH" data-node-id="OASTL_CYSTEINE_SYNTH" data-loci="AT4G14880,AT2G43750" data-bin="14.4">
-<rect x="313.7" y="464.9" width="196.6" height="67.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
-<text class="ppa-label" x="412.0" y="482.9">OAS Thiol-Lyase (OAS-TL)</text>
-<text class="ppa-sub" x="412.0" y="498.3">BIN 14.4 Cysteine Synthase A/B</text>
-<g class="ppa-subunit" data-locus="AT4G14880"><rect x="364.3" y="512.6" width="49.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="388.8" y="523.1">OAS-A1</text></g>
-<g class="ppa-subunit" data-locus="AT2G43750"><rect x="417.3" y="512.6" width="42.5" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="438.5" y="523.1">OAS-B</text></g>
+<rect x="313.4" y="464.9" width="196.6" height="67.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="411.7" y="482.9">OAS Thiol-Lyase (OAS-TL)</text>
+<text class="ppa-sub" x="411.7" y="498.3">BIN 14.4 Cysteine Synthase A/B</text>
+<g class="ppa-subunit" data-locus="AT4G14880"><rect x="363.9" y="512.6" width="49.0" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="388.4" y="523.1">OAS-A1</text></g>
+<g class="ppa-subunit" data-locus="AT2G43750"><rect x="416.9" y="512.6" width="42.5" height="14" rx="4" fill="rgba(0,0,0,0.06)" stroke="var(--ppa-hairline)" stroke-width="0.8" /><text class="ppa-subunit-text" x="438.2" y="523.1">OAS-B</text></g>
 </g>
 <g class="ppa-node simple " id="node-SULFITE_REDUCTASE_SIR" data-node-id="SULFITE_REDUCTASE_SIR" data-loci="AT5G04590" data-bin="14.3">
-<rect x="542.3" y="475.9" width="182.2" height="45.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
-<text class="ppa-label" x="633.4" y="493.9">Sulfite Reductase (SiR)</text>
-<text class="ppa-sub" x="633.4" y="509.3">BIN 14.3 SiR Sulfide Formation</text>
+<rect x="542.0" y="475.9" width="182.7" height="45.6" rx="8" ry="8" fill="var(--ppa-node-fill)" />
+<text class="ppa-label" x="633.3" y="493.9">Sulfite Reductase (SiR)</text>
+<text class="ppa-sub" x="633.3" y="509.3">BIN 14.3 SiR Sulfide Formation</text>
 </g>
 <text class="ppa-caption" x="40.0" y="654.0">Primary inorganic nitrogen and sulfur assimilation in plants. Soil nitrate is reduced to nitrite in the cytosol by Nitrate</text>
 <text class="ppa-caption" x="40.0" y="668.9">Reductase (NIA1/2), transported into the chloroplast, and reduced to ammonium by Nitrite Reductase (NIR1). Ammonium is assimilated</text>

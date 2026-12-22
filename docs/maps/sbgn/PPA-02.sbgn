@@ -74,7 +74,7 @@
     </glyph>
     <glyph id="PSI_CORE" class="complex" compartmentRef="comp_thylakoid_membrane">
       <label text="Photosystem I Core" />
-      <bbox x="48.01" y="317.30" w="170.17" h="67.65" />
+      <bbox x="48.01" y="317.30" w="170.18" h="67.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="PSI_CORE" compartment="thylakoid_membrane" mapmanBin="1.1.2">
           <ns0:locus>ATCG00350</ns0:locus>
@@ -86,7 +86,7 @@
     </glyph>
     <glyph id="FERREDOXIN_POOL" class="macromolecule" compartmentRef="comp_thylakoid_membrane">
       <label text="Ferredoxin (FD)" />
-      <bbox x="250.18" y="328.30" w="145.08" h="45.65" />
+      <bbox x="250.19" y="328.30" w="145.07" h="45.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="FERREDOXIN_POOL" compartment="thylakoid_membrane" mapmanBin="1.1.6">
           <ns0:locus>AT1G10960</ns0:locus>
@@ -97,7 +97,7 @@
     </glyph>
     <glyph id="FNR_REDUCTASE" class="macromolecule" compartmentRef="comp_thylakoid_membrane">
       <label text="Ferredoxin-NADP+ Reductase" />
-      <bbox x="427.26" y="328.30" w="227.41" h="45.65" />
+      <bbox x="427.26" y="328.30" w="227.42" h="45.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="FNR_REDUCTASE" compartment="thylakoid_membrane" mapmanBin="1.1.7">
           <ns0:locus>AT5G66190</ns0:locus>
@@ -107,7 +107,7 @@
     </glyph>
     <glyph id="CYCLIC_FLOW_PGR5" class="complex" compartmentRef="comp_thylakoid_membrane">
       <label text="Cyclic Electron Flow (CEF)" />
-      <bbox x="49.54" y="424.94" w="201.80" h="67.65" />
+      <bbox x="49.55" y="424.94" w="201.80" h="67.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="CYCLIC_FLOW_PGR5" compartment="thylakoid_membrane" mapmanBin="1.1.8">
           <ns0:locus>AT2G05620</ns0:locus>
@@ -118,7 +118,7 @@
     </glyph>
     <glyph id="CHLORO_ATP_SYNTHASE" class="complex" compartmentRef="comp_thylakoid_membrane">
       <label text="CF0-CF1 ATP Synthase" />
-      <bbox x="283.35" y="424.94" w="178.86" h="67.65" />
+      <bbox x="283.35" y="424.94" w="178.87" h="67.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="CHLORO_ATP_SYNTHASE" compartment="thylakoid_membrane" mapmanBin="1.1.4">
           <ns0:locus>ATCG00120</ns0:locus>
@@ -129,7 +129,7 @@
     </glyph>
     <glyph id="NADPH_ATP_OUTPUT" class="simple chemical" compartmentRef="comp_thylakoid_membrane">
       <label text="NADPH &amp; ATP Pool" />
-      <bbox x="494.21" y="435.94" w="158.93" h="45.65" />
+      <bbox x="494.21" y="435.94" w="158.92" h="45.65" />
       <extension>
         <ns0:annotation xmlns:ppa="https://dr-richard-barker.github.io/plant-pathway-atlas/ppa/1.0" nodeId="NADPH_ATP_OUTPUT" compartment="thylakoid_membrane" />
       </extension>
@@ -156,11 +156,11 @@
     </arc>
     <arc id="arc_5" class="consumption" source="PLASTOCYANIN_POOL" target="PSI_CORE">
       <start x="499.70" y="262.22" />
-      <end x="218.18" y="330.49" />
+      <end x="218.19" y="330.49" />
     </arc>
     <arc id="arc_6" class="consumption" source="PSI_CORE" target="FERREDOXIN_POOL">
-      <start x="218.18" y="351.12" />
-      <end x="250.18" y="351.12" />
+      <start x="218.19" y="351.12" />
+      <end x="250.19" y="351.12" />
     </arc>
     <arc id="arc_7" class="consumption" source="FERREDOXIN_POOL" target="FNR_REDUCTASE">
       <start x="395.26" y="351.12" />
@@ -175,7 +175,7 @@
       <end x="204.58" y="424.94" />
     </arc>
     <arc id="arc_10" class="consumption" source="CYCLIC_FLOW_PGR5" target="PLASTOQUINONE_POOL">
-      <start x="150.44" y="424.94" />
+      <start x="150.45" y="424.94" />
       <end x="143.54" y="266.30" />
     </arc>
     <arc id="arc_11" class="consumption" source="CYTOCHROME_B6F" target="CHLORO_ATP_SYNTHASE">
